@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" role="img" aria-label="シズク">
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#c7f1fa"/><stop offset=".42" stop-color="#54a8d8"/><stop offset="1" stop-color="#286b9b"/></linearGradient><linearGradient id="wing" x2="0" y2="1"><stop stop-color="#c7f1fa"/><stop offset="1" stop-color="#54a8d8"/></linearGradient></defs>
+<ellipse cx="126" cy="222" rx="77" ry="12" fill="#20354b" opacity=".13"/>
+<g stroke="#286b9b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="url(#wing)"><path d="M89 117Q13 83 25 150Q48 157 51 178Q76 151 92 164Z"/><path d="M165 117Q241 83 229 150Q206 157 203 178Q178 151 162 164Z"/></g>
+<path d="M164 158Q228 164 226 190Q224 208 204 205Q219 185 168 180" fill="none" stroke="#286b9b" stroke-width="13" stroke-linecap="round"/><path d="M207 198l20 9-19 9Z" fill="#c7f1fa" stroke="#286b9b" stroke-width="3"/>
+<path d="M72 147Q56 109 86 82Q104 56 132 61Q172 54 184 97Q204 144 164 178Q133 201 99 179Q79 168 72 147Z" fill="url(#skin)" stroke="#286b9b" stroke-width="5"/>
+<path d="M75 110Q25 72 40 145Q54 170 83 151M170 108Q222 74 208 145Q193 170 165 151" fill="#b7eafa" stroke="#286b9b" stroke-width="5"/><path d="M127 38Q102 64 127 82Q152 64 127 38Z" fill="#e7fbff"/>
+<path d="M93 171Q126 194 158 169Q154 197 126 199Q99 196 93 171Z" fill="#c7f1fa" opacity=".85" stroke="#286b9b" stroke-width="3"/>
+<ellipse cx="103" cy="119" rx="11" ry="15" fill="#fff" stroke="#286b9b" stroke-width="3"/><ellipse cx="151" cy="119" rx="11" ry="15" fill="#fff" stroke="#286b9b" stroke-width="3"/><ellipse cx="105" cy="121" rx="4" ry="8" fill="#243448"/><ellipse cx="149" cy="121" rx="4" ry="8" fill="#243448"/>
+<path d="M116 145Q127 153 138 144" fill="none" stroke="#286b9b" stroke-width="3" stroke-linecap="round"/><circle cx="86" cy="139" r="7" fill="#ef9c9b" opacity=".7"/><circle cx="168" cy="139" r="7" fill="#ef9c9b" opacity=".7"/>
+<path d="M95 182 88 207m65-25 9 25" stroke="#286b9b" stroke-width="9" stroke-linecap="round"/><path d="M78 210h22m52 0h23" stroke="#286b9b" stroke-width="7" stroke-linecap="round"/>
+<g fill="#c7f1fa" opacity=".9"><path d="M95 93l7-9 7 9-7 7Z"/><path d="M143 88l7-9 7 9-7 7Z"/><circle cx="116" cy="155" r="5"/></g>
+</svg>

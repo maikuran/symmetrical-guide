@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" role="img" aria-label="ステラ">
+<defs><linearGradient id="skin" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff6cf"/><stop offset=".42" stop-color="#e8c96c"/><stop offset="1" stop-color="#a98237"/></linearGradient><linearGradient id="wing" x2="0" y2="1"><stop stop-color="#fff6cf"/><stop offset="1" stop-color="#e8c96c"/></linearGradient></defs>
+<ellipse cx="126" cy="222" rx="77" ry="12" fill="#20354b" opacity=".13"/>
+<g stroke="#a98237" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="url(#wing)"><path d="M92 111Q56 26 27 62Q40 92 35 134Q65 118 86 160Z"/><path d="M163 111Q194 26 223 62Q210 92 215 134Q185 118 169 160Z"/></g>
+<path d="M163 160Q211 173 222 202L201 218Q194 193 165 183" fill="none" stroke="#a98237" stroke-width="13" stroke-linecap="round"/><path d="M207 198l20 9-19 9Z" fill="#fff6cf" stroke="#a98237" stroke-width="3"/>
+<path d="M83 157Q60 124 79 89Q96 53 132 60Q176 62 181 104Q196 149 159 181Q121 200 92 177Z" fill="url(#skin)" stroke="#a98237" stroke-width="5"/>
+<path d="M127 20 139 59 177 45 153 78 190 98 148 99 127 137 106 99 64 98 101 78 77 45 115 59Z" fill="#fff2b0" stroke="#a98237" stroke-width="4"/><circle cx="127" cy="113" r="8" fill="#fff"/>
+<path d="M93 171Q126 194 158 169Q154 197 126 199Q99 196 93 171Z" fill="#fff6cf" opacity=".85" stroke="#a98237" stroke-width="3"/>
+<ellipse cx="103" cy="119" rx="11" ry="15" fill="#fff" stroke="#a98237" stroke-width="3"/><ellipse cx="151" cy="119" rx="11" ry="15" fill="#fff" stroke="#a98237" stroke-width="3"/><ellipse cx="105" cy="121" rx="4" ry="8" fill="#243448"/><ellipse cx="149" cy="121" rx="4" ry="8" fill="#243448"/>
+<path d="M116 145Q127 153 138 144" fill="none" stroke="#a98237" stroke-width="3" stroke-linecap="round"/><circle cx="86" cy="139" r="7" fill="#ef9c9b" opacity=".7"/><circle cx="168" cy="139" r="7" fill="#ef9c9b" opacity=".7"/>
+<path d="M95 182 88 207m65-25 9 25" stroke="#a98237" stroke-width="9" stroke-linecap="round"/><path d="M78 210h22m52 0h23" stroke="#a98237" stroke-width="7" stroke-linecap="round"/>
+<g fill="#fff6cf" opacity=".9"><path d="M95 93l7-9 7 9-7 7Z"/><path d="M143 88l7-9 7 9-7 7Z"/><circle cx="90" cy="161" r="4"/></g>
+</svg>
