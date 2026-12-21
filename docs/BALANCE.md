@@ -30,3 +30,23 @@
 - Lv.30: 3 matching-element dragons at Lv.20, Player Lv.10.
 - Lv.40: 4 matching-element dragons at Lv.25, Player Lv.15.
 - Lv.50: 4 matching-element dragons at Lv.35, Player Lv.20.
+
+## 2026-12-22 dragon stat and trinket pass
+
+- Neutral base before element modifiers: HP 200, attack 60, defense 40 at level 1. Each element and element combination modifies these base values.
+- Per-level growth: HP ×1.22, attack ×1.18, defense ×1.16. At level 30, the neutral reference reaches HP 63,894 and attack 7,290 before element, temple, sigil, or normal-trinket modifiers. Across the current 60 dragon definitions, level-30 HP ranges from 60,061 to 84,660 before other bonuses.
+- Dual-element multiplier: ×1.12; triple-element multiplier: ×1.25. Each element also contributes a stat modifier, so different combinations have different results.
+- Normal battle trinkets are distinct from sigil trinkets. Five normal trinkets increase one selected stat: HP +5%, attack +4%, or defense +4%. Normal trinkets drop during battles; sigil trinkets remain dedicated to sigil equipment, removal, and fusion.
+
+## 2026-12-22 enemy difficulty rebalance
+- Stage 1 enemy stat multiplier raised from 0.42 to 1.15; it remains one Lv.1 enemy so the two starter dragons can still win with sensible target selection.
+- Stages 2–3 use 1.18, 4–10 use 1.28, 11–25 use 1.38, 26–50 use 1.50, 51–75 use 1.65, and 76–100 use 1.80 enemy stat multipliers.
+- Expedition enemies now use each stage definition's `enemyLevel` instead of an unrelated formula that capped the final stage near Lv.20. Stage 100 therefore uses its authored Lv.48 enemies.
+- Enemy skill activation chance increased from 35% to 50%; enemy basic attack power raised from 72% to 90%.
+- Free battles and arena rivals now use full base stats (1.0 multiplier) rather than 62%/72% scaled stats.
+
+## 2026-12-22 farm and progression update
+- Farm Lv.1 produces 6 food per hour, with a storage cap of 72 food (12 hours). Each farm level adds 2 food/hour and increases the cap accordingly.
+- Harvesting only transfers already-produced food to the player; it never creates an instant fixed reward.
+- Each player-level increase grants one previously unowned dragon with exactly one element. The grant history is stored in `player.giftedLevels`.
+- The winter joke event has 10 limited dragons. One random, non-repeating dragon can be claimed each day from Dec 22 through Dec 25, 2026 (Japan time).

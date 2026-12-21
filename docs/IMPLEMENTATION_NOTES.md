@@ -16,3 +16,10 @@ The legacy gameplay script was replaced with a single progression/combat flow wh
 
 ## External dependencies
 No runtime JavaScript package is required. The application is served by the included Node.js static server. GitHub integration requires internet access and a user-provided token.
+
+## 2026-12-22 update
+- Replaced instant farm harvest rewards with timed production, offline accumulation, and a 12-hour storage cap.
+- Added one single-element dragon gift for each player level gained, with duplicate prevention.
+- Added a Japan-time Dec 22–25 joke event with 10 unique limited dragons and one random non-repeating daily claim. Cryonox is the blue cosmic crystal Ancient dragon.
+- Rebuilt all 70 dragon SVG portraits with per-dragon variations and a dedicated Cryonox illustration.
+- Dragonbase save file path and branch are persisted across reloads.

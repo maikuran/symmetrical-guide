@@ -1,4 +1,4 @@
-window.ELEMENTS=[
+window.ELEMENTS = [
   {
     "id": "fire",
     "name": "ひ",
@@ -38,10 +38,15 @@ window.ELEMENTS=[
     "id": "ice",
     "name": "こおり",
     "color": "#8fcbd5"
+  },
+  {
+    "id": "ancient",
+    "name": "えんしぇんと",
+    "color": "#b99be7"
   }
 ];
 ELEMENTS.push({id:"ancient",name:"えんしぇんと",color:"#b99be7"});
-window.DRAGONS=[
+window.DRAGONS = [
   {
     "id": "dragon-01",
     "name": "ヒバナ",
@@ -119,7 +124,10 @@ window.DRAGONS=[
     "name": "コハク",
     "description": "なかまのきもちにびんかんで、おだやかなせいかく。",
     "element": "earth",
-    "elements": ["earth","water"],
+    "elements": [
+      "earth",
+      "water"
+    ],
     "rarity": "Common",
     "base": {
       "hp": 98,
@@ -192,7 +200,10 @@ window.DRAGONS=[
     "name": "ビリリ",
     "description": "かぜのながれをよむのがとくいなたびずき。",
     "element": "thunder",
-    "elements": ["thunder","wind"],
+    "elements": [
+      "thunder",
+      "wind"
+    ],
     "rarity": "Common",
     "base": {
       "hp": 106,
@@ -241,7 +252,10 @@ window.DRAGONS=[
     "name": "フレア",
     "description": "こうきしんおうせいで、しまのくさばなをあつめるのがすき。",
     "element": "fire",
-    "elements": ["fire","light"],
+    "elements": [
+      "fire",
+      "light"
+    ],
     "rarity": "Common",
     "base": {
       "hp": 111,
@@ -266,7 +280,11 @@ window.DRAGONS=[
     "name": "アワユキ",
     "description": "ちいさなからだにつよいいしをひめている。",
     "element": "water",
-    "elements": ["fire","wind","light"],
+    "elements": [
+      "fire",
+      "wind",
+      "light"
+    ],
     "rarity": "Common",
     "base": {
       "hp": 114,
@@ -315,7 +333,10 @@ window.DRAGONS=[
     "name": "モグラノ",
     "description": "なかまのきもちにびんかんで、おだやかなせいかく。",
     "element": "earth",
-    "elements": ["water","ice"],
+    "elements": [
+      "water",
+      "ice"
+    ],
     "rarity": "Common",
     "base": {
       "hp": 119,
@@ -388,7 +409,10 @@ window.DRAGONS=[
     "name": "ライカ",
     "description": "かぜのながれをよむのがとくいなたびずき。",
     "element": "thunder",
-    "elements": ["earth","fire"],
+    "elements": [
+      "earth",
+      "fire"
+    ],
     "rarity": "Common",
     "base": {
       "hp": 127,
@@ -461,7 +485,10 @@ window.DRAGONS=[
     "name": "アクアリス",
     "description": "ちいさなからだにつよいいしをひめている。",
     "element": "water",
-    "elements": ["wind","light"],
+    "elements": [
+      "wind",
+      "light"
+    ],
     "rarity": "Common",
     "base": {
       "hp": 135,
@@ -510,7 +537,11 @@ window.DRAGONS=[
     "name": "ガンロック",
     "description": "なかまのきもちにびんかんで、おだやかなせいかく。",
     "element": "earth",
-    "elements": ["water","ice","light"],
+    "elements": [
+      "water",
+      "ice",
+      "light"
+    ],
     "rarity": "Uncommon",
     "base": {
       "hp": 141,
@@ -535,7 +566,10 @@ window.DRAGONS=[
     "name": "セレネ",
     "description": "よぞらをながめるしずかなじかんがすき。",
     "element": "light",
-    "elements": ["dark","ice"],
+    "elements": [
+      "dark",
+      "ice"
+    ],
     "rarity": "Uncommon",
     "base": {
       "hp": 144,
@@ -608,7 +642,10 @@ window.DRAGONS=[
     "name": "ユキネ",
     "description": "ふるいいせきのそばでくらしている。",
     "element": "ice",
-    "elements": ["thunder","fire"],
+    "elements": [
+      "thunder",
+      "fire"
+    ],
     "rarity": "Uncommon",
     "base": {
       "hp": 152,
@@ -681,7 +718,10 @@ window.DRAGONS=[
     "name": "ソヨカ",
     "description": "なかまをまもるときにほんとうのちからをはっきする。",
     "element": "wind",
-    "elements": ["water","light"],
+    "elements": [
+      "water",
+      "light"
+    ],
     "rarity": "Uncommon",
     "base": {
       "hp": 160,
@@ -754,7 +794,10 @@ window.DRAGONS=[
     "name": "カゲロウ",
     "description": "めずらしいこうせきをみつけるさいのうがある。",
     "element": "dark",
-    "elements": ["earth","dark"],
+    "elements": [
+      "earth",
+      "dark"
+    ],
     "rarity": "Uncommon",
     "base": {
       "hp": 168,
@@ -827,7 +870,10 @@ window.DRAGONS=[
     "name": "ドラコ",
     "description": "こうきしんおうせいで、しまのくさばなをあつめるのがすき。",
     "element": "fire",
-    "elements": ["wind","thunder"],
+    "elements": [
+      "wind",
+      "thunder"
+    ],
     "rarity": "Rare",
     "base": {
       "hp": 176,
@@ -900,7 +946,10 @@ window.DRAGONS=[
     "name": "グラニト",
     "description": "なかまのきもちにびんかんで、おだやかなせいかく。",
     "element": "earth",
-    "elements": ["ice","water"],
+    "elements": [
+      "ice",
+      "water"
+    ],
     "rarity": "Rare",
     "base": {
       "hp": 184,
@@ -973,7 +1022,10 @@ window.DRAGONS=[
     "name": "テンペスト",
     "description": "かぜのながれをよむのがとくいなたびずき。",
     "element": "thunder",
-    "elements": ["fire","earth"],
+    "elements": [
+      "fire",
+      "earth"
+    ],
     "rarity": "Rare",
     "base": {
       "hp": 192,
@@ -998,7 +1050,11 @@ window.DRAGONS=[
     "name": "クリスタ",
     "description": "ふるいいせきのそばでくらしている。",
     "element": "ice",
-    "elements": ["thunder","wind","light"],
+    "elements": [
+      "thunder",
+      "wind",
+      "light"
+    ],
     "rarity": "Rare",
     "base": {
       "hp": 195,
@@ -1047,7 +1103,10 @@ window.DRAGONS=[
     "name": "ネレイス",
     "description": "ちいさなからだにつよいいしをひめている。",
     "element": "water",
-    "elements": ["light","wind"],
+    "elements": [
+      "light",
+      "wind"
+    ],
     "rarity": "Rare",
     "base": {
       "hp": 200,
@@ -1120,7 +1179,10 @@ window.DRAGONS=[
     "name": "ステラ",
     "description": "よぞらをながめるしずかなじかんがすき。",
     "element": "light",
-    "elements": ["dark","thunder"],
+    "elements": [
+      "dark",
+      "thunder"
+    ],
     "rarity": "Epic",
     "base": {
       "hp": 208,
@@ -1193,7 +1255,10 @@ window.DRAGONS=[
     "name": "フブキ",
     "description": "ふるいいせきのそばでくらしている。",
     "element": "ice",
-    "elements": ["ice","light"],
+    "elements": [
+      "ice",
+      "light"
+    ],
     "rarity": "Epic",
     "base": {
       "hp": 216,
@@ -1242,7 +1307,11 @@ window.DRAGONS=[
     "name": "マリーナ",
     "description": "ちいさなからだにつよいいしをひめている。",
     "element": "water",
-    "elements": ["ice","dark","water"],
+    "elements": [
+      "ice",
+      "dark",
+      "water"
+    ],
     "rarity": "Epic",
     "base": {
       "hp": 222,
@@ -1267,7 +1336,10 @@ window.DRAGONS=[
     "name": "ゼファ",
     "description": "なかまをまもるときにほんとうのちからをはっきする。",
     "element": "wind",
-    "elements": ["fire","thunder"],
+    "elements": [
+      "fire",
+      "thunder"
+    ],
     "rarity": "Epic",
     "base": {
       "hp": 225,
@@ -1340,7 +1412,10 @@ window.DRAGONS=[
     "name": "アビス",
     "description": "めずらしいこうせきをみつけるさいのうがある。",
     "element": "dark",
-    "elements": ["water","dark"],
+    "elements": [
+      "water",
+      "dark"
+    ],
     "rarity": "Epic",
     "base": {
       "hp": 233,
@@ -1365,7 +1440,11 @@ window.DRAGONS=[
     "name": "トール",
     "description": "かぜのながれをよむのがとくいなたびずき。",
     "element": "thunder",
-    "elements": ["fire","earth","thunder"],
+    "elements": [
+      "fire",
+      "earth",
+      "thunder"
+    ],
     "rarity": "Legendary",
     "base": {
       "hp": 235,
@@ -1438,7 +1517,11 @@ window.DRAGONS=[
     "name": "リヴァ",
     "description": "ちいさなからだにつよいいしをひめている。",
     "element": "water",
-    "elements": ["light","water","wind"],
+    "elements": [
+      "light",
+      "water",
+      "wind"
+    ],
     "rarity": "Legendary",
     "base": {
       "hp": 243,
@@ -1505,5 +1588,258 @@ window.DRAGONS=[
     "skillType": "heal",
     "shape": "けっしょうのりゅう",
     "acquisition": "こうはい"
+  },
+  {
+    "id": "dragon-61",
+    "name": "クリオノックス",
+    "description": "ほしのうみでうまれた せいなるこおりのけっしょうりゅう。あおいぎんがをまとい ひとみにはうちゅうがうつる。",
+    "element": "ancient",
+    "elements": [
+      "ancient",
+      "ice",
+      "light"
+    ],
+    "rarity": "Mythic",
+    "base": {
+      "hp": 310,
+      "attack": 66,
+      "defense": 52,
+      "speed": 48
+    },
+    "growth": {
+      "hp": 15,
+      "attack": 3.5,
+      "defense": 2.8,
+      "speed": 2.1
+    },
+    "skill": "Damage Leech",
+    "skillPower": 1.7,
+    "skillType": "drain",
+    "shape": "うちゅうをおおうけっしょうのはねと ほしのかんむり",
+    "acquisition": "2026クリスマス限定"
+  },
+  {
+    "id": "dragon-62",
+    "name": "ヴォイドリス",
+    "description": "ひかりをのみこむ こくしょくのきりをまとった しずかなやみのりゅう。",
+    "element": "dark",
+    "rarity": "Legendary",
+    "base": {
+      "hp": 270,
+      "attack": 61,
+      "defense": 46,
+      "speed": 45
+    },
+    "growth": {
+      "hp": 13,
+      "attack": 3.2,
+      "defense": 2.4,
+      "speed": 2
+    },
+    "skill": "Creeping Shadows",
+    "skillPower": 1.65,
+    "skillType": "damage",
+    "shape": "うすいきりのまくと くろいかぎづめ",
+    "acquisition": "2026クリスマス限定"
+  },
+  {
+    "id": "dragon-63",
+    "name": "ソルフェリオ",
+    "description": "たいようのひかりをたてがみにためる きんいろのひかりのりゅう。",
+    "element": "light",
+    "rarity": "Epic",
+    "base": {
+      "hp": 255,
+      "attack": 59,
+      "defense": 43,
+      "speed": 47
+    },
+    "growth": {
+      "hp": 12,
+      "attack": 3.1,
+      "defense": 2.3,
+      "speed": 2.2
+    },
+    "skill": "Solar Flare",
+    "skillPower": 1.7,
+    "skillType": "damage",
+    "shape": "たいようのかざりばねと ひかるたてがみ",
+    "acquisition": "2026クリスマス限定"
+  },
+  {
+    "id": "dragon-64",
+    "name": "フロストベル",
+    "description": "こおったすずのような すんだおとでゆきをよぶ こおりのりゅう。",
+    "element": "ice",
+    "rarity": "Epic",
+    "base": {
+      "hp": 280,
+      "attack": 55,
+      "defense": 51,
+      "speed": 40
+    },
+    "growth": {
+      "hp": 14,
+      "attack": 2.9,
+      "defense": 2.8,
+      "speed": 1.8
+    },
+    "skill": "Vengeful Sword",
+    "skillPower": 1.55,
+    "skillType": "defend",
+    "shape": "すずらんのようなつのと つららのしっぽ",
+    "acquisition": "2026クリスマス限定"
+  },
+  {
+    "id": "dragon-65",
+    "name": "ヴォルカニア",
+    "description": "たいちのねつをからだにためる かざんのようなあかいりゅう。",
+    "element": "fire",
+    "rarity": "Legendary",
+    "base": {
+      "hp": 290,
+      "attack": 68,
+      "defense": 48,
+      "speed": 39
+    },
+    "growth": {
+      "hp": 14,
+      "attack": 3.6,
+      "defense": 2.5,
+      "speed": 1.7
+    },
+    "skill": "Explosive Results",
+    "skillPower": 1.8,
+    "skillType": "damage",
+    "shape": "ようがんのこうらと いわのつばさ",
+    "acquisition": "2026クリスマス限定"
+  },
+  {
+    "id": "dragon-66",
+    "name": "アズレイア",
+    "description": "ふかいうみのひかりをおびた みずのながれをあやつるりゅう。",
+    "element": "water",
+    "rarity": "Epic",
+    "base": {
+      "hp": 275,
+      "attack": 57,
+      "defense": 47,
+      "speed": 46
+    },
+    "growth": {
+      "hp": 13,
+      "attack": 3,
+      "defense": 2.5,
+      "speed": 2.2
+    },
+    "skill": "Revitalize",
+    "skillPower": 1.6,
+    "skillType": "heal",
+    "shape": "ひれのようなつばさと しずくのほうせき",
+    "acquisition": "2026クリスマス限定"
+  },
+  {
+    "id": "dragon-67",
+    "name": "テンペスタ",
+    "description": "そらのうずをおいかける かぜとらいめいのはやてのりゅう。",
+    "element": "wind",
+    "elements": [
+      "wind",
+      "thunder"
+    ],
+    "rarity": "Legendary",
+    "base": {
+      "hp": 250,
+      "attack": 65,
+      "defense": 41,
+      "speed": 55
+    },
+    "growth": {
+      "hp": 11,
+      "attack": 3.5,
+      "defense": 2.1,
+      "speed": 2.7
+    },
+    "skill": "Dark Clouds",
+    "skillPower": 1.55,
+    "skillType": "debuff",
+    "shape": "ながいかざきりのつばさと らいこうのつの",
+    "acquisition": "2026クリスマス限定"
+  },
+  {
+    "id": "dragon-68",
+    "name": "グラヴェル",
+    "description": "やまのしんぶにねむる こだいのいわをまとったつちのりゅう。",
+    "element": "earth",
+    "rarity": "Epic",
+    "base": {
+      "hp": 320,
+      "attack": 54,
+      "defense": 58,
+      "speed": 32
+    },
+    "growth": {
+      "hp": 16,
+      "attack": 2.8,
+      "defense": 3.2,
+      "speed": 1.4
+    },
+    "skill": "Stone Shield",
+    "skillPower": 1.5,
+    "skillType": "defend",
+    "shape": "いわのかぶとと だんがんのしっぽ",
+    "acquisition": "2026クリスマス限定"
+  },
+  {
+    "id": "dragon-69",
+    "name": "ライトニングレイ",
+    "description": "いなずまをおびた するどいひれでくもをきりさくりゅう。",
+    "element": "thunder",
+    "rarity": "Legendary",
+    "base": {
+      "hp": 260,
+      "attack": 70,
+      "defense": 42,
+      "speed": 53
+    },
+    "growth": {
+      "hp": 12,
+      "attack": 3.8,
+      "defense": 2.2,
+      "speed": 2.5
+    },
+    "skill": "Electric Jolt",
+    "skillPower": 1.8,
+    "skillType": "damage",
+    "shape": "でんこうのひれと ほうでんするしっぽ",
+    "acquisition": "2026クリスマス限定"
+  },
+  {
+    "id": "dragon-70",
+    "name": "セレスティア",
+    "description": "ほしのひかりをみちびく そらのはてからきた ぎんいろのりゅう。",
+    "element": "ancient",
+    "elements": [
+      "ancient",
+      "light"
+    ],
+    "rarity": "Mythic",
+    "base": {
+      "hp": 300,
+      "attack": 63,
+      "defense": 50,
+      "speed": 50
+    },
+    "growth": {
+      "hp": 15,
+      "attack": 3.3,
+      "defense": 2.7,
+      "speed": 2.4
+    },
+    "skill": "Damage Leech",
+    "skillPower": 1.7,
+    "skillType": "drain",
+    "shape": "ぎんがのリングと ほしのかんむり",
+    "acquisition": "2026クリスマス限定"
   }
 ];

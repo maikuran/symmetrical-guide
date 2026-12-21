@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" role="img" aria-label="クリオノックス">
+<defs>
+ <linearGradient id="armor" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#e8ffff"/><stop offset=".2" stop-color="#75e3ff"/><stop offset=".52" stop-color="#3478d8"/><stop offset=".78" stop-color="#1a367f"/><stop offset="1" stop-color="#10183e"/></linearGradient>
+ <linearGradient id="membrane" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#d9ffff"/><stop offset=".35" stop-color="#4fc8f2"/><stop offset="1" stop-color="#172b75"/></linearGradient>
+ <linearGradient id="crystal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".35" stop-color="#a9f4ff"/><stop offset=".7" stop-color="#718fff"/><stop offset="1" stop-color="#263d9a"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff7d4"/><stop offset="1" stop-color="#8de9ff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<ellipse cx="158" cy="273" rx="112" ry="12" fill="#07142f" opacity=".32"/>
+<!-- celestial orbit -->
+<g fill="none" stroke-linecap="round"><ellipse cx="158" cy="145" rx="146" ry="89" stroke="#72eaff" stroke-width="2.5" opacity=".55" transform="rotate(-26 158 145)"/><ellipse cx="158" cy="145" rx="128" ry="65" stroke="#c0baff" stroke-width="2" opacity=".65" transform="rotate(35 158 145)"/><path d="M33 155Q155 8 288 142" stroke="#d8faff" stroke-width="1.5" opacity=".5"/></g>
+<g fill="#75eaff" opacity=".6" filter="url(#glow)"><circle cx="47" cy="83" r="18"/><circle cx="276" cy="73" r="20"/><circle cx="272" cy="214" r="14"/></g>
+<!-- enormous faceted wings -->
+<g stroke="#102c70" stroke-width="6" stroke-linejoin="round">
+ <path d="M137 153Q91 77 24 26L47 91 12 78 43 143 73 130 87 189 112 164Z" fill="url(#membrane)"/>
+ <path d="M184 151Q230 70 296 27L273 91 308 78 277 143 247 130 233 189 209 164Z" fill="url(#membrane)"/>
+ <path d="M137 153L33 39M137 153L49 137M184 151L287 39M184 151L271 137" fill="none" stroke="#c7f8ff" stroke-width="3" opacity=".9"/>
+ <path d="M116 158L76 92 93 185M205 158L245 92 228 185" fill="none" stroke="#4f9de2" stroke-width="4"/>
+</g>
+<!-- long crystal tail -->
+<path d="M193 195Q264 185 281 231Q269 266 226 238Q210 226 185 221" fill="none" stroke="#172f79" stroke-width="24" stroke-linecap="round"/>
+<path d="M277 218L316 230 281 255 269 239Z" fill="url(#crystal)" stroke="#102d70" stroke-width="5"/>
+<!-- body and plated limbs -->
+<path d="M101 181Q105 137 142 128Q185 112 219 151Q244 184 216 224Q190 252 145 238Q103 225 101 181Z" fill="url(#armor)" stroke="#10275f" stroke-width="7"/>
+<path d="M119 199Q157 226 210 190Q208 235 169 243Q131 239 119 199Z" fill="#b5f4ff" stroke="#244d9d" stroke-width="4"/>
+<g fill="url(#armor)" stroke="#10275f" stroke-width="6" stroke-linejoin="round">
+ <path d="M119 205Q96 224 101 256L128 261 145 231Z"/><path d="M194 207Q220 224 213 257L185 263 174 231Z"/>
+ <path d="M129 218L111 267 145 263 155 232Z"/><path d="M192 218L211 267 178 263 167 232Z"/>
+</g>
+<g fill="url(#crystal)" stroke="#214b9b" stroke-width="4"><path d="M107 250l-8 23 28-7 7-18Z"/><path d="M207 250l8 23-28-7-7-18Z"/></g>
+<!-- crystalline dorsal crown and neck -->
+<path d="M143 145Q112 113 124 79Q140 47 177 55Q210 65 209 102Q204 132 183 150Z" fill="url(#armor)" stroke="#10275f" stroke-width="7"/>
+<g fill="url(#crystal)" stroke="#173d89" stroke-width="4" stroke-linejoin="round">
+ <path d="M129 84L103 25 143 53 157 4 174 54 211 20 196 83Z"/>
+ <path d="M120 143L91 115 105 157 131 168Z"/><path d="M196 139L225 108 211 158 188 169Z"/>
+</g>
+<!-- angular ancient dragon face -->
+<path d="M117 91Q143 65 181 77Q212 88 214 116L197 143 162 157 126 140 104 116Z" fill="url(#armor)" stroke="#0e255e" stroke-width="6"/>
+<path d="M111 113L74 128 112 146 151 143 170 126 151 108Z" fill="#75c9f2" stroke="#123273" stroke-width="5"/>
+<path d="M113 142Q145 158 188 137L178 164Q143 178 119 157Z" fill="#d4faff" stroke="#173a82" stroke-width="4"/>
+<!-- narrow luminous eyes and brow ridges -->
+<path d="M119 105L148 96 143 113 119 119Z" fill="#f6ffff" stroke="#143276" stroke-width="4"/>
+<path d="M174 96L202 105 201 119 178 113Z" fill="#f6ffff" stroke="#143276" stroke-width="4"/>
+<path d="M118 101L151 91M171 91L204 101" stroke="#071b4e" stroke-width="8" stroke-linecap="round"/>
+<path d="M131 108l10 2M185 102l10 4" stroke="#061a45" stroke-width="4" stroke-linecap="round"/>
+<path d="M148 147l8 5 9-7" fill="none" stroke="#123273" stroke-width="4" stroke-linecap="round"/>
+<!-- floating star-crystals -->
+<g fill="url(#crystal)" stroke="#2251a1" stroke-width="3"><path d="M38 181L49 151 61 181 49 207Z"/><path d="M271 105L282 78 294 105 282 128Z"/><path d="M247 37L255 17 265 39 255 57Z"/><path d="M72 45L79 27 88 47 79 64Z"/></g>
+<g fill="#fff6cf"><path d="M47 211l5 12 13 5-13 5-5 12-5-12-13-5 13-5Z"/><path d="M284 160l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/><circle cx="226" cy="31" r="3"/><circle cx="92" cy="221" r="3"/></g>
+</svg>

@@ -46,3 +46,18 @@
 アリーナ画面からプレイヤー名、参戦ドラゴン1～3体、GitHubトークンを設定して登録します。トークンの保存を明示的に選んだ場合、localStorageとIndexedDBの両方へ端末内保存します。これは暗号化されない端末内保存です。共有端末では保存しないでください。
 
 12月31日のシーズン終了時、全員にウペリドラゴンを配布し、Dragonbase登録プロフィールのトロフィー最多プレイヤーにリースクドラゴンを配布します。順位の確定にはDragonbaseへの接続が必要です。
+
+### Arena, trinkets, and local save destination
+
+- In Arena, select 1–3 of your dragons, choose a player shown in the Dragonbase roster, then start the match. Registered opponent teams are controlled by AI. The last successfully loaded roster is cached locally for offline display.
+- Normal trinkets are battle drops. Five normal trinkets improve one chosen stat on a dragon: HP (+5%), attack (+4%), or defense (+4%). Sigil trinkets are a separate currency used only for sigil equipment, removal, and fusion.
+- Neutral base stats are HP 200 / attack 60 at level 1. Elements and combinations modify the base. Level-30 neutral reference HP is 63,894; the current dragon set ranges from 60,061 to 84,660 HP before other bonuses.
+- The save page remembers a relative save path. Choose a destination folder in a browser that supports the File System Access API to write the `.dbsave` file there. The browser does not permit arbitrary absolute path access.
+
+## 2026 Winter update (v1.0)
+- Farm food is produced over real time: 6 food/hour at Farm Lv.1, with a 12-hour storage cap. Harvesting only collects produced food.
+- Each player-level increase grants one unowned single-element dragon.
+- The December 22–25, 2026 joke event “ぼっちなあなたにエンシェントプレゼント” grants one random, non-repeating limited dragon per day from a ten-dragon roster.
+- Cryonox (クリオノックス) is the blue cosmic crystal Ancient dragon in the event roster.
+- All 70 dragon portraits have individual SVG artwork; the original 60 and 10 limited additions are included.
+- Dragonbase file path and branch settings are remembered in localStorage and in the save settings.
