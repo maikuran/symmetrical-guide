@@ -1,7 +1,7 @@
 window.EXPEDITION_STAGES=[
   {
     "id": 1,
-    "name": "空の旅 01",
+    "name": "風渡りの草原 01",
     "element": "earth",
     "enemyLevel": 1,
     "enemyIds": [
@@ -13,14 +13,24 @@ window.EXPEDITION_STAGES=[
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 68,
-      "coins": 62,
-      "food": 17
-    }
+      "xp": 63,
+      "coins": 42,
+      "food": 12
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      1,
+      1,
+      2
+    ],
+    "enemyScale": 0.941,
+    "enemyAttackScale": 0.911,
+    "enemyDefenseScale": 0.921,
+    "enemySkillChance": 0.13
   },
   {
     "id": 2,
-    "name": "空の旅 02",
+    "name": "風渡りの草原 02",
     "element": "thunder",
     "enemyLevel": 1,
     "enemyIds": [
@@ -32,14 +42,24 @@ window.EXPEDITION_STAGES=[
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 76,
-      "coins": 74,
-      "food": 19
-    }
+      "xp": 72,
+      "coins": 49,
+      "food": 14
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      1,
+      1,
+      2
+    ],
+    "enemyScale": 0.942,
+    "enemyAttackScale": 0.912,
+    "enemyDefenseScale": 0.922,
+    "enemySkillChance": 0.13
   },
   {
     "id": 3,
-    "name": "空の旅 03",
+    "name": "風渡りの草原 03",
     "element": "water",
     "enemyLevel": 1,
     "enemyIds": [
@@ -51,14 +71,24 @@ window.EXPEDITION_STAGES=[
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 84,
-      "coins": 86,
-      "food": 21
-    }
+      "xp": 80,
+      "coins": 57,
+      "food": 16
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      1,
+      2,
+      2
+    ],
+    "enemyScale": 0.942,
+    "enemyAttackScale": 0.913,
+    "enemyDefenseScale": 0.923,
+    "enemySkillChance": 0.14
   },
   {
     "id": 4,
-    "name": "空の旅 04",
+    "name": "風渡りの草原 04",
     "element": "dark",
     "enemyLevel": 2,
     "enemyIds": [
@@ -66,18 +96,28 @@ window.EXPEDITION_STAGES=[
       "dragon-01",
       "dragon-22"
     ],
-    "sigil": "royal",
+    "sigil": null,
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 92,
-      "coins": 98,
-      "food": 23
-    }
+      "xp": 89,
+      "coins": 64,
+      "food": 18
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      2,
+      2,
+      3
+    ],
+    "enemyScale": 0.943,
+    "enemyAttackScale": 0.914,
+    "enemyDefenseScale": 0.924,
+    "enemySkillChance": 0.14
   },
   {
     "id": 5,
-    "name": "空の旅 05",
+    "name": "風渡りの草原 05",
     "element": "fire",
     "enemyLevel": 2,
     "enemyIds": [
@@ -89,14 +129,24 @@ window.EXPEDITION_STAGES=[
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 100,
-      "coins": 110,
-      "food": 25
-    }
+      "xp": 97,
+      "coins": 71,
+      "food": 20
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      2,
+      2,
+      3
+    ],
+    "enemyScale": 0.944,
+    "enemyAttackScale": 0.915,
+    "enemyDefenseScale": 0.924,
+    "enemySkillChance": 0.15
   },
   {
     "id": 6,
-    "name": "空の旅 06",
+    "name": "風渡りの草原 06",
     "element": "earth",
     "enemyLevel": 3,
     "enemyIds": [
@@ -108,14 +158,24 @@ window.EXPEDITION_STAGES=[
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 108,
-      "coins": 122,
-      "food": 27
-    }
+      "xp": 105,
+      "coins": 78,
+      "food": 22
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      3,
+      4,
+      4
+    ],
+    "enemyScale": 0.945,
+    "enemyAttackScale": 0.917,
+    "enemyDefenseScale": 0.925,
+    "enemySkillChance": 0.16
   },
   {
     "id": 7,
-    "name": "空の旅 07",
+    "name": "風渡りの草原 07",
     "element": "thunder",
     "enemyLevel": 3,
     "enemyIds": [
@@ -127,14 +187,24 @@ window.EXPEDITION_STAGES=[
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 116,
-      "coins": 134,
-      "food": 29
-    }
+      "xp": 114,
+      "coins": 85,
+      "food": 24
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      3,
+      3,
+      4
+    ],
+    "enemyScale": 0.946,
+    "enemyAttackScale": 0.918,
+    "enemyDefenseScale": 0.926,
+    "enemySkillChance": 0.16
   },
   {
     "id": 8,
-    "name": "空の旅 08",
+    "name": "風渡りの草原 08",
     "element": "wind",
     "enemyLevel": 4,
     "enemyIds": [
@@ -146,14 +216,24 @@ window.EXPEDITION_STAGES=[
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 124,
-      "coins": 146,
-      "food": 31
-    }
+      "xp": 122,
+      "coins": 93,
+      "food": 26
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      4,
+      4,
+      5
+    ],
+    "enemyScale": 0.946,
+    "enemyAttackScale": 0.919,
+    "enemyDefenseScale": 0.927,
+    "enemySkillChance": 0.17
   },
   {
     "id": 9,
-    "name": "空の旅 09",
+    "name": "風渡りの草原 09",
     "element": "dark",
     "enemyLevel": 4,
     "enemyIds": [
@@ -161,18 +241,28 @@ window.EXPEDITION_STAGES=[
       "dragon-56",
       "dragon-27"
     ],
-    "sigil": null,
+    "sigil": "royal",
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 132,
-      "coins": 158,
-      "food": 33
-    }
+      "xp": 131,
+      "coins": 100,
+      "food": 28
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      4,
+      5,
+      5
+    ],
+    "enemyScale": 0.947,
+    "enemyAttackScale": 0.92,
+    "enemyDefenseScale": 0.928,
+    "enemySkillChance": 0.17
   },
   {
     "id": 10,
-    "name": "属性の守護者 10",
+    "name": "風渡りの草原 10",
     "element": "fire",
     "enemyLevel": 5,
     "enemyIds": [
@@ -184,14 +274,24 @@ window.EXPEDITION_STAGES=[
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 140,
-      "coins": 170,
-      "food": 35
-    }
+      "xp": 139,
+      "coins": 107,
+      "food": 31
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      5,
+      5,
+      6
+    ],
+    "enemyScale": 0.948,
+    "enemyAttackScale": 0.921,
+    "enemyDefenseScale": 0.929,
+    "enemySkillChance": 0.18
   },
   {
     "id": 11,
-    "name": "空の旅 11",
+    "name": "蒼潮の入り江 01",
     "element": "earth",
     "enemyLevel": 5,
     "enemyIds": [
@@ -199,18 +299,28 @@ window.EXPEDITION_STAGES=[
       "dragon-18",
       "dragon-53"
     ],
-    "sigil": null,
+    "sigil": "royal",
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 148,
-      "coins": 182,
-      "food": 37
-    }
+      "xp": 147,
+      "coins": 114,
+      "food": 33
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      5,
+      5,
+      6
+    ],
+    "enemyScale": 0.949,
+    "enemyAttackScale": 0.922,
+    "enemyDefenseScale": 0.93,
+    "enemySkillChance": 0.19
   },
   {
     "id": 12,
-    "name": "空の旅 12",
+    "name": "蒼潮の入り江 02",
     "element": "ice",
     "enemyLevel": 6,
     "enemyIds": [
@@ -223,13 +333,23 @@ window.EXPEDITION_STAGES=[
     "skillLevel": 0,
     "reward": {
       "xp": 156,
-      "coins": 194,
-      "food": 39
-    }
+      "coins": 121,
+      "food": 35
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      6,
+      7,
+      7
+    ],
+    "enemyScale": 0.95,
+    "enemyAttackScale": 0.923,
+    "enemyDefenseScale": 0.931,
+    "enemySkillChance": 0.19
   },
   {
     "id": 13,
-    "name": "空の旅 13",
+    "name": "蒼潮の入り江 03",
     "element": "wind",
     "enemyLevel": 6,
     "enemyIds": [
@@ -237,18 +357,28 @@ window.EXPEDITION_STAGES=[
       "dragon-40",
       "dragon-19"
     ],
-    "sigil": null,
+    "sigil": "royal",
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
       "xp": 164,
-      "coins": 206,
-      "food": 41
-    }
+      "coins": 129,
+      "food": 37
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      6,
+      6,
+      7
+    ],
+    "enemyScale": 0.95,
+    "enemyAttackScale": 0.924,
+    "enemyDefenseScale": 0.932,
+    "enemySkillChance": 0.2
   },
   {
     "id": 14,
-    "name": "空の旅 14",
+    "name": "蒼潮の入り江 04",
     "element": "dark",
     "enemyLevel": 7,
     "enemyIds": [
@@ -256,18 +386,28 @@ window.EXPEDITION_STAGES=[
       "dragon-51",
       "dragon-32"
     ],
-    "sigil": null,
+    "sigil": "royal",
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 172,
-      "coins": 218,
-      "food": 43
-    }
+      "xp": 173,
+      "coins": 136,
+      "food": 39
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      7,
+      7,
+      8
+    ],
+    "enemyScale": 0.951,
+    "enemyAttackScale": 0.925,
+    "enemyDefenseScale": 0.933,
+    "enemySkillChance": 0.2
   },
   {
     "id": 15,
-    "name": "空の旅 15",
+    "name": "蒼潮の入り江 05",
     "element": "fire",
     "enemyLevel": 7,
     "enemyIds": [
@@ -275,18 +415,28 @@ window.EXPEDITION_STAGES=[
       "dragon-02",
       "dragon-45"
     ],
-    "sigil": null,
+    "sigil": "royal",
     "sigilRank": "Common",
     "skillLevel": 0,
     "reward": {
-      "xp": 180,
-      "coins": 230,
-      "food": 45
-    }
+      "xp": 181,
+      "coins": 143,
+      "food": 41
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      7,
+      8,
+      8
+    ],
+    "enemyScale": 0.952,
+    "enemyAttackScale": 0.926,
+    "enemyDefenseScale": 0.933,
+    "enemySkillChance": 0.21
   },
   {
     "id": 16,
-    "name": "空の旅 16",
+    "name": "蒼潮の入り江 06",
     "element": "light",
     "enemyLevel": 8,
     "enemyIds": [
@@ -294,18 +444,28 @@ window.EXPEDITION_STAGES=[
       "dragon-13",
       "dragon-58"
     ],
-    "sigil": "royal",
+    "sigil": "guardian",
     "sigilRank": "Common",
-    "skillLevel": 1,
+    "skillLevel": 0,
     "reward": {
-      "xp": 188,
-      "coins": 242,
-      "food": 47
-    }
+      "xp": 189,
+      "coins": 150,
+      "food": 43
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      8,
+      8,
+      9
+    ],
+    "enemyScale": 0.953,
+    "enemyAttackScale": 0.928,
+    "enemyDefenseScale": 0.934,
+    "enemySkillChance": 0.22
   },
   {
     "id": 17,
-    "name": "空の旅 17",
+    "name": "蒼潮の入り江 07",
     "element": "ice",
     "enemyLevel": 8,
     "enemyIds": [
@@ -313,18 +473,28 @@ window.EXPEDITION_STAGES=[
       "dragon-24",
       "dragon-11"
     ],
-    "sigil": null,
+    "sigil": "guardian",
     "sigilRank": "Common",
     "skillLevel": 1,
     "reward": {
-      "xp": 196,
-      "coins": 254,
-      "food": 49
-    }
+      "xp": 198,
+      "coins": 157,
+      "food": 45
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      8,
+      8,
+      9
+    ],
+    "enemyScale": 0.954,
+    "enemyAttackScale": 0.929,
+    "enemyDefenseScale": 0.935,
+    "enemySkillChance": 0.22
   },
   {
     "id": 18,
-    "name": "空の旅 18",
+    "name": "蒼潮の入り江 08",
     "element": "wind",
     "enemyLevel": 9,
     "enemyIds": [
@@ -332,18 +502,28 @@ window.EXPEDITION_STAGES=[
       "dragon-35",
       "dragon-24"
     ],
-    "sigil": null,
+    "sigil": "guardian",
     "sigilRank": "Common",
     "skillLevel": 1,
     "reward": {
-      "xp": 204,
-      "coins": 266,
-      "food": 51
-    }
+      "xp": 206,
+      "coins": 165,
+      "food": 47
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      9,
+      10,
+      10
+    ],
+    "enemyScale": 0.954,
+    "enemyAttackScale": 0.93,
+    "enemyDefenseScale": 0.936,
+    "enemySkillChance": 0.23
   },
   {
     "id": 19,
-    "name": "空の旅 19",
+    "name": "蒼潮の入り江 09",
     "element": "dark",
     "enemyLevel": 9,
     "enemyIds": [
@@ -351,18 +531,28 @@ window.EXPEDITION_STAGES=[
       "dragon-46",
       "dragon-37"
     ],
-    "sigil": null,
+    "sigil": "guardian",
     "sigilRank": "Common",
     "skillLevel": 1,
     "reward": {
-      "xp": 212,
-      "coins": 278,
-      "food": 53
-    }
+      "xp": 215,
+      "coins": 172,
+      "food": 49
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      9,
+      9,
+      10
+    ],
+    "enemyScale": 0.955,
+    "enemyAttackScale": 0.931,
+    "enemyDefenseScale": 0.937,
+    "enemySkillChance": 0.23
   },
   {
     "id": 20,
-    "name": "属性の守護者 20",
+    "name": "蒼潮の入り江 10",
     "element": "water",
     "enemyLevel": 10,
     "enemyIds": [
@@ -374,14 +564,24 @@ window.EXPEDITION_STAGES=[
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 220,
-      "coins": 290,
-      "food": 55
-    }
+      "xp": 223,
+      "coins": 179,
+      "food": 51
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      10,
+      10,
+      11
+    ],
+    "enemyScale": 0.956,
+    "enemyAttackScale": 0.932,
+    "enemyDefenseScale": 0.938,
+    "enemySkillChance": 0.24
   },
   {
     "id": 21,
-    "name": "空の旅 21",
+    "name": "紅蓮火山帯 01",
     "element": "light",
     "enemyLevel": 10,
     "enemyIds": [
@@ -389,18 +589,28 @@ window.EXPEDITION_STAGES=[
       "dragon-08",
       "dragon-03"
     ],
-    "sigil": null,
+    "sigil": "guardian",
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 228,
-      "coins": 302,
-      "food": 57
-    }
+      "xp": 231,
+      "coins": 186,
+      "food": 53
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      10,
+      11,
+      11
+    ],
+    "enemyScale": 0.957,
+    "enemyAttackScale": 0.933,
+    "enemyDefenseScale": 0.939,
+    "enemySkillChance": 0.25
   },
   {
     "id": 22,
-    "name": "空の旅 22",
+    "name": "紅蓮火山帯 02",
     "element": "ice",
     "enemyLevel": 11,
     "enemyIds": [
@@ -408,18 +618,28 @@ window.EXPEDITION_STAGES=[
       "dragon-19",
       "dragon-16"
     ],
-    "sigil": null,
+    "sigil": "guardian",
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 236,
-      "coins": 314,
-      "food": 59
-    }
+      "xp": 240,
+      "coins": 193,
+      "food": 55
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      11,
+      11,
+      12
+    ],
+    "enemyScale": 0.958,
+    "enemyAttackScale": 0.934,
+    "enemyDefenseScale": 0.94,
+    "enemySkillChance": 0.25
   },
   {
     "id": 23,
-    "name": "空の旅 23",
+    "name": "紅蓮火山帯 03",
     "element": "wind",
     "enemyLevel": 11,
     "enemyIds": [
@@ -427,18 +647,28 @@ window.EXPEDITION_STAGES=[
       "dragon-30",
       "dragon-29"
     ],
-    "sigil": null,
+    "sigil": "guardian",
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 244,
-      "coins": 326,
-      "food": 61
-    }
+      "xp": 248,
+      "coins": 201,
+      "food": 57
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      11,
+      11,
+      12
+    ],
+    "enemyScale": 0.958,
+    "enemyAttackScale": 0.935,
+    "enemyDefenseScale": 0.941,
+    "enemySkillChance": 0.26
   },
   {
     "id": 24,
-    "name": "空の旅 24",
+    "name": "紅蓮火山帯 04",
     "element": "thunder",
     "enemyLevel": 12,
     "enemyIds": [
@@ -446,18 +676,28 @@ window.EXPEDITION_STAGES=[
       "dragon-41",
       "dragon-42"
     ],
-    "sigil": "royal",
+    "sigil": "vitality",
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 252,
-      "coins": 338,
-      "food": 63
-    }
+      "xp": 257,
+      "coins": 208,
+      "food": 59
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      12,
+      13,
+      13
+    ],
+    "enemyScale": 0.959,
+    "enemyAttackScale": 0.936,
+    "enemyDefenseScale": 0.942,
+    "enemySkillChance": 0.26
   },
   {
     "id": 25,
-    "name": "空の旅 25",
+    "name": "紅蓮火山帯 05",
     "element": "water",
     "enemyLevel": 12,
     "enemyIds": [
@@ -465,18 +705,28 @@ window.EXPEDITION_STAGES=[
       "dragon-52",
       "dragon-55"
     ],
-    "sigil": null,
+    "sigil": "vitality",
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 260,
-      "coins": 350,
-      "food": 65
-    }
+      "xp": 265,
+      "coins": 215,
+      "food": 61
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      12,
+      12,
+      13
+    ],
+    "enemyScale": 0.96,
+    "enemyAttackScale": 0.938,
+    "enemyDefenseScale": 0.943,
+    "enemySkillChance": 0.27
   },
   {
     "id": 26,
-    "name": "空の旅 26",
+    "name": "紅蓮火山帯 06",
     "element": "light",
     "enemyLevel": 13,
     "enemyIds": [
@@ -484,18 +734,28 @@ window.EXPEDITION_STAGES=[
       "dragon-03",
       "dragon-08"
     ],
-    "sigil": null,
+    "sigil": "vitality",
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 268,
-      "coins": 362,
-      "food": 67
-    }
+      "xp": 273,
+      "coins": 222,
+      "food": 63
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      13,
+      13,
+      14
+    ],
+    "enemyScale": 0.961,
+    "enemyAttackScale": 0.939,
+    "enemyDefenseScale": 0.943,
+    "enemySkillChance": 0.28
   },
   {
     "id": 27,
-    "name": "空の旅 27",
+    "name": "紅蓮火山帯 07",
     "element": "ice",
     "enemyLevel": 13,
     "enemyIds": [
@@ -503,37 +763,57 @@ window.EXPEDITION_STAGES=[
       "dragon-14",
       "dragon-21"
     ],
-    "sigil": null,
+    "sigil": "vitality",
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 276,
-      "coins": 374,
-      "food": 69
-    }
+      "xp": 282,
+      "coins": 229,
+      "food": 65
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      13,
+      14,
+      14
+    ],
+    "enemyScale": 0.962,
+    "enemyAttackScale": 0.94,
+    "enemyDefenseScale": 0.944,
+    "enemySkillChance": 0.28
   },
   {
     "id": 28,
-    "name": "空の旅 28",
+    "name": "紅蓮火山帯 08",
     "element": "earth",
-    "enemyLevel": 13,
+    "enemyLevel": 14,
     "enemyIds": [
       "dragon-19",
       "dragon-25",
       "dragon-34"
     ],
-    "sigil": "royal",
+    "sigil": "vitality",
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 284,
-      "coins": 386,
-      "food": 71
-    }
+      "xp": 290,
+      "coins": 237,
+      "food": 67
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      14,
+      14,
+      15
+    ],
+    "enemyScale": 0.962,
+    "enemyAttackScale": 0.941,
+    "enemyDefenseScale": 0.945,
+    "enemySkillChance": 0.29
   },
   {
     "id": 29,
-    "name": "空の旅 29",
+    "name": "紅蓮火山帯 09",
     "element": "thunder",
     "enemyLevel": 14,
     "enemyIds": [
@@ -541,20 +821,30 @@ window.EXPEDITION_STAGES=[
       "dragon-36",
       "dragon-47"
     ],
-    "sigil": null,
+    "sigil": "vitality",
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 292,
-      "coins": 398,
-      "food": 73
-    }
+      "xp": 299,
+      "coins": 244,
+      "food": 69
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      14,
+      14,
+      15
+    ],
+    "enemyScale": 0.963,
+    "enemyAttackScale": 0.942,
+    "enemyDefenseScale": 0.946,
+    "enemySkillChance": 0.29
   },
   {
     "id": 30,
-    "name": "属性の守護者 30",
+    "name": "紅蓮火山帯 10",
     "element": "water",
-    "enemyLevel": 14,
+    "enemyLevel": 15,
     "enemyIds": [
       "dragon-33",
       "dragon-47",
@@ -564,14 +854,24 @@ window.EXPEDITION_STAGES=[
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 300,
-      "coins": 410,
-      "food": 75
-    }
+      "xp": 307,
+      "coins": 251,
+      "food": 72
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      15,
+      16,
+      16
+    ],
+    "enemyScale": 0.964,
+    "enemyAttackScale": 0.943,
+    "enemyDefenseScale": 0.947,
+    "enemySkillChance": 0.3
   },
   {
     "id": 31,
-    "name": "空の旅 31",
+    "name": "琥珀の峡谷 01",
     "element": "light",
     "enemyLevel": 15,
     "enemyIds": [
@@ -579,37 +879,57 @@ window.EXPEDITION_STAGES=[
       "dragon-58",
       "dragon-13"
     ],
-    "sigil": null,
+    "sigil": "vitality",
     "sigilRank": "Normal",
     "skillLevel": 1,
     "reward": {
-      "xp": 308,
-      "coins": 422,
-      "food": 77
-    }
+      "xp": 315,
+      "coins": 258,
+      "food": 74
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      15,
+      15,
+      16
+    ],
+    "enemyScale": 0.965,
+    "enemyAttackScale": 0.944,
+    "enemyDefenseScale": 0.948,
+    "enemySkillChance": 0.31
   },
   {
     "id": 32,
-    "name": "空の旅 32",
+    "name": "琥珀の峡谷 02",
     "element": "fire",
-    "enemyLevel": 15,
+    "enemyLevel": 16,
     "enemyIds": [
       "dragon-47",
       "dragon-09",
       "dragon-26"
     ],
-    "sigil": "royal",
+    "sigil": "swift",
     "sigilRank": "Normal",
-    "skillLevel": 2,
+    "skillLevel": 1,
     "reward": {
-      "xp": 316,
-      "coins": 434,
-      "food": 79
-    }
+      "xp": 324,
+      "coins": 265,
+      "food": 76
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      16,
+      16,
+      17
+    ],
+    "enemyScale": 0.966,
+    "enemyAttackScale": 0.945,
+    "enemyDefenseScale": 0.949,
+    "enemySkillChance": 0.31
   },
   {
     "id": 33,
-    "name": "空の旅 33",
+    "name": "琥珀の峡谷 03",
     "element": "earth",
     "enemyLevel": 16,
     "enemyIds": [
@@ -617,37 +937,57 @@ window.EXPEDITION_STAGES=[
       "dragon-20",
       "dragon-39"
     ],
-    "sigil": null,
+    "sigil": "swift",
     "sigilRank": "Normal",
     "skillLevel": 2,
     "reward": {
-      "xp": 324,
-      "coins": 446,
-      "food": 81
-    }
+      "xp": 332,
+      "coins": 273,
+      "food": 78
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      16,
+      17,
+      17
+    ],
+    "enemyScale": 0.966,
+    "enemyAttackScale": 0.946,
+    "enemyDefenseScale": 0.95,
+    "enemySkillChance": 0.32
   },
   {
     "id": 34,
-    "name": "空の旅 34",
+    "name": "琥珀の峡谷 04",
     "element": "thunder",
-    "enemyLevel": 16,
+    "enemyLevel": 17,
     "enemyIds": [
       "dragon-01",
       "dragon-31",
       "dragon-52"
     ],
-    "sigil": null,
+    "sigil": "swift",
     "sigilRank": "Normal",
     "skillLevel": 2,
     "reward": {
-      "xp": 332,
-      "coins": 458,
-      "food": 83
-    }
+      "xp": 341,
+      "coins": 280,
+      "food": 80
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      17,
+      17,
+      18
+    ],
+    "enemyScale": 0.967,
+    "enemyAttackScale": 0.947,
+    "enemyDefenseScale": 0.951,
+    "enemySkillChance": 0.32
   },
   {
     "id": 35,
-    "name": "空の旅 35",
+    "name": "琥珀の峡谷 05",
     "element": "water",
     "enemyLevel": 17,
     "enemyIds": [
@@ -655,37 +995,57 @@ window.EXPEDITION_STAGES=[
       "dragon-42",
       "dragon-05"
     ],
-    "sigil": null,
+    "sigil": "swift",
     "sigilRank": "Normal",
     "skillLevel": 2,
     "reward": {
-      "xp": 340,
-      "coins": 470,
-      "food": 85
-    }
+      "xp": 349,
+      "coins": 287,
+      "food": 82
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      17,
+      17,
+      18
+    ],
+    "enemyScale": 0.968,
+    "enemyAttackScale": 0.949,
+    "enemyDefenseScale": 0.952,
+    "enemySkillChance": 0.33
   },
   {
     "id": 36,
-    "name": "空の旅 36",
+    "name": "琥珀の峡谷 06",
     "element": "dark",
-    "enemyLevel": 17,
+    "enemyLevel": 18,
     "enemyIds": [
       "dragon-15",
       "dragon-53",
       "dragon-18"
     ],
-    "sigil": "royal",
+    "sigil": "swift",
     "sigilRank": "Normal",
     "skillLevel": 2,
     "reward": {
-      "xp": 348,
-      "coins": 482,
-      "food": 87
-    }
+      "xp": 357,
+      "coins": 294,
+      "food": 84
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      18,
+      19,
+      19
+    ],
+    "enemyScale": 0.969,
+    "enemyAttackScale": 0.95,
+    "enemyDefenseScale": 0.952,
+    "enemySkillChance": 0.34
   },
   {
     "id": 37,
-    "name": "空の旅 37",
+    "name": "琥珀の峡谷 07",
     "element": "fire",
     "enemyLevel": 18,
     "enemyIds": [
@@ -693,37 +1053,57 @@ window.EXPEDITION_STAGES=[
       "dragon-04",
       "dragon-31"
     ],
-    "sigil": null,
+    "sigil": "swift",
     "sigilRank": "Normal",
     "skillLevel": 2,
     "reward": {
-      "xp": 356,
-      "coins": 494,
-      "food": 89
-    }
+      "xp": 366,
+      "coins": 301,
+      "food": 86
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      18,
+      18,
+      19
+    ],
+    "enemyScale": 0.97,
+    "enemyAttackScale": 0.951,
+    "enemyDefenseScale": 0.953,
+    "enemySkillChance": 0.34
   },
   {
     "id": 38,
-    "name": "空の旅 38",
+    "name": "琥珀の峡谷 08",
     "element": "earth",
-    "enemyLevel": 18,
+    "enemyLevel": 19,
     "enemyIds": [
       "dragon-29",
       "dragon-15",
       "dragon-44"
     ],
-    "sigil": null,
+    "sigil": "swift",
     "sigilRank": "Normal",
     "skillLevel": 2,
     "reward": {
-      "xp": 364,
-      "coins": 506,
-      "food": 91
-    }
+      "xp": 374,
+      "coins": 309,
+      "food": 88
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      19,
+      19,
+      20
+    ],
+    "enemyScale": 0.97,
+    "enemyAttackScale": 0.952,
+    "enemyDefenseScale": 0.954,
+    "enemySkillChance": 0.35
   },
   {
     "id": 39,
-    "name": "空の旅 39",
+    "name": "琥珀の峡谷 09",
     "element": "thunder",
     "enemyLevel": 19,
     "enemyIds": [
@@ -731,37 +1111,57 @@ window.EXPEDITION_STAGES=[
       "dragon-26",
       "dragon-57"
     ],
-    "sigil": null,
+    "sigil": "swift",
     "sigilRank": "Normal",
     "skillLevel": 2,
     "reward": {
-      "xp": 372,
-      "coins": 518,
-      "food": 93
-    }
+      "xp": 383,
+      "coins": 316,
+      "food": 90
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      19,
+      20,
+      20
+    ],
+    "enemyScale": 0.971,
+    "enemyAttackScale": 0.953,
+    "enemyDefenseScale": 0.955,
+    "enemySkillChance": 0.35
   },
   {
     "id": 40,
-    "name": "属性の守護者 40",
+    "name": "琥珀の峡谷 10",
     "element": "wind",
-    "enemyLevel": 19,
+    "enemyLevel": 20,
     "enemyIds": [
       "dragon-43",
       "dragon-37",
       "dragon-10"
     ],
-    "sigil": "swift",
-    "sigilRank": "Normal",
+    "sigil": "elemental",
+    "sigilRank": "Hyper",
     "skillLevel": 2,
     "reward": {
-      "xp": 380,
-      "coins": 530,
-      "food": 95
-    }
+      "xp": 391,
+      "coins": 323,
+      "food": 92
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      20,
+      20,
+      21
+    ],
+    "enemyScale": 0.972,
+    "enemyAttackScale": 0.954,
+    "enemyDefenseScale": 0.956,
+    "enemySkillChance": 0.36
   },
   {
     "id": 41,
-    "name": "空の旅 41",
+    "name": "雷鳴の高原 01",
     "element": "dark",
     "enemyLevel": 20,
     "enemyIds": [
@@ -769,37 +1169,57 @@ window.EXPEDITION_STAGES=[
       "dragon-48",
       "dragon-23"
     ],
-    "sigil": null,
-    "sigilRank": "Normal",
+    "sigil": "elemental",
+    "sigilRank": "Hyper",
     "skillLevel": 2,
     "reward": {
-      "xp": 388,
-      "coins": 542,
-      "food": 97
-    }
+      "xp": 399,
+      "coins": 330,
+      "food": 94
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      20,
+      20,
+      21
+    ],
+    "enemyScale": 0.973,
+    "enemyAttackScale": 0.955,
+    "enemyDefenseScale": 0.957,
+    "enemySkillChance": 0.37
   },
   {
     "id": 42,
-    "name": "空の旅 42",
+    "name": "雷鳴の高原 02",
     "element": "fire",
-    "enemyLevel": 20,
+    "enemyLevel": 21,
     "enemyIds": [
       "dragon-57",
       "dragon-59",
       "dragon-36"
     ],
-    "sigil": null,
-    "sigilRank": "Normal",
+    "sigil": "elemental",
+    "sigilRank": "Hyper",
     "skillLevel": 2,
     "reward": {
-      "xp": 396,
-      "coins": 554,
-      "food": 99
-    }
+      "xp": 408,
+      "coins": 337,
+      "food": 96
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      21,
+      22,
+      22
+    ],
+    "enemyScale": 0.974,
+    "enemyAttackScale": 0.956,
+    "enemyDefenseScale": 0.958,
+    "enemySkillChance": 0.37
   },
   {
     "id": 43,
-    "name": "空の旅 43",
+    "name": "雷鳴の高原 03",
     "element": "earth",
     "enemyLevel": 21,
     "enemyIds": [
@@ -807,37 +1227,57 @@ window.EXPEDITION_STAGES=[
       "dragon-10",
       "dragon-49"
     ],
-    "sigil": null,
-    "sigilRank": "Normal",
+    "sigil": "elemental",
+    "sigilRank": "Hyper",
     "skillLevel": 2,
     "reward": {
-      "xp": 404,
-      "coins": 566,
-      "food": 101
-    }
+      "xp": 416,
+      "coins": 345,
+      "food": 98
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      21,
+      21,
+      22
+    ],
+    "enemyScale": 0.974,
+    "enemyAttackScale": 0.957,
+    "enemyDefenseScale": 0.959,
+    "enemySkillChance": 0.38
   },
   {
     "id": 44,
-    "name": "空の旅 44",
+    "name": "雷鳴の高原 04",
     "element": "ice",
-    "enemyLevel": 21,
+    "enemyLevel": 22,
     "enemyIds": [
       "dragon-11",
       "dragon-21",
       "dragon-02"
     ],
-    "sigil": "royal",
-    "sigilRank": "Normal",
+    "sigil": "elemental",
+    "sigilRank": "Hyper",
     "skillLevel": 2,
     "reward": {
-      "xp": 412,
-      "coins": 578,
-      "food": 103
-    }
+      "xp": 425,
+      "coins": 352,
+      "food": 100
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      22,
+      22,
+      23
+    ],
+    "enemyScale": 0.975,
+    "enemyAttackScale": 0.958,
+    "enemyDefenseScale": 0.96,
+    "enemySkillChance": 0.38
   },
   {
     "id": 45,
-    "name": "空の旅 45",
+    "name": "雷鳴の高原 05",
     "element": "wind",
     "enemyLevel": 22,
     "enemyIds": [
@@ -845,37 +1285,57 @@ window.EXPEDITION_STAGES=[
       "dragon-32",
       "dragon-15"
     ],
-    "sigil": null,
-    "sigilRank": "Normal",
+    "sigil": "elemental",
+    "sigilRank": "Hyper",
     "skillLevel": 2,
     "reward": {
-      "xp": 420,
-      "coins": 590,
-      "food": 105
-    }
+      "xp": 433,
+      "coins": 359,
+      "food": 102
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      22,
+      23,
+      23
+    ],
+    "enemyScale": 0.976,
+    "enemyAttackScale": 0.96,
+    "enemyDefenseScale": 0.961,
+    "enemySkillChance": 0.39
   },
   {
     "id": 46,
-    "name": "空の旅 46",
+    "name": "雷鳴の高原 06",
     "element": "dark",
-    "enemyLevel": 22,
+    "enemyLevel": 23,
     "enemyIds": [
       "dragon-25",
       "dragon-43",
       "dragon-28"
     ],
-    "sigil": null,
-    "sigilRank": "Normal",
+    "sigil": "elemental",
+    "sigilRank": "Hyper",
     "skillLevel": 2,
     "reward": {
-      "xp": 428,
-      "coins": 602,
-      "food": 107
-    }
+      "xp": 441,
+      "coins": 366,
+      "food": 104
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      23,
+      23,
+      24
+    ],
+    "enemyScale": 0.977,
+    "enemyAttackScale": 0.961,
+    "enemyDefenseScale": 0.961,
+    "enemySkillChance": 0.4
   },
   {
     "id": 47,
-    "name": "空の旅 47",
+    "name": "雷鳴の高原 07",
     "element": "fire",
     "enemyLevel": 23,
     "enemyIds": [
@@ -883,37 +1343,57 @@ window.EXPEDITION_STAGES=[
       "dragon-54",
       "dragon-41"
     ],
-    "sigil": null,
-    "sigilRank": "Normal",
+    "sigil": "elemental",
+    "sigilRank": "Hyper",
     "skillLevel": 2,
     "reward": {
-      "xp": 436,
-      "coins": 614,
-      "food": 109
-    }
+      "xp": 450,
+      "coins": 373,
+      "food": 106
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      23,
+      23,
+      24
+    ],
+    "enemyScale": 0.978,
+    "enemyAttackScale": 0.962,
+    "enemyDefenseScale": 0.962,
+    "enemySkillChance": 0.4
   },
   {
     "id": 48,
-    "name": "空の旅 48",
+    "name": "雷鳴の高原 08",
     "element": "light",
-    "enemyLevel": 23,
+    "enemyLevel": 24,
     "enemyIds": [
       "dragon-39",
       "dragon-05",
       "dragon-54"
     ],
-    "sigil": "royal",
-    "sigilRank": "Normal",
-    "skillLevel": 3,
+    "sigil": "berserk",
+    "sigilRank": "Hyper",
+    "skillLevel": 2,
     "reward": {
-      "xp": 444,
-      "coins": 626,
-      "food": 111
-    }
+      "xp": 458,
+      "coins": 381,
+      "food": 108
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      24,
+      25,
+      25
+    ],
+    "enemyScale": 0.978,
+    "enemyAttackScale": 0.963,
+    "enemyDefenseScale": 0.963,
+    "enemySkillChance": 0.41
   },
   {
     "id": 49,
-    "name": "空の旅 49",
+    "name": "雷鳴の高原 09",
     "element": "ice",
     "enemyLevel": 24,
     "enemyIds": [
@@ -921,37 +1401,57 @@ window.EXPEDITION_STAGES=[
       "dragon-16",
       "dragon-07"
     ],
-    "sigil": null,
-    "sigilRank": "Normal",
+    "sigil": "berserk",
+    "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 452,
-      "coins": 638,
-      "food": 113
-    }
+      "xp": 467,
+      "coins": 388,
+      "food": 110
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      24,
+      24,
+      25
+    ],
+    "enemyScale": 0.979,
+    "enemyAttackScale": 0.964,
+    "enemyDefenseScale": 0.964,
+    "enemySkillChance": 0.41
   },
   {
     "id": 50,
-    "name": "属性の守護者 50",
+    "name": "雷鳴の高原 10",
     "element": "wind",
-    "enemyLevel": 24,
+    "enemyLevel": 25,
     "enemyIds": [
       "dragon-53",
       "dragon-27",
       "dragon-20"
     ],
-    "sigil": "elemental",
+    "sigil": "berserk",
     "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 460,
-      "coins": 650,
-      "food": 115
-    }
+      "xp": 475,
+      "coins": 395,
+      "food": 112
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      25,
+      25,
+      26
+    ],
+    "enemyScale": 0.98,
+    "enemyAttackScale": 0.965,
+    "enemyDefenseScale": 0.965,
+    "enemySkillChance": 0.42
   },
   {
     "id": 51,
-    "name": "空の旅 51",
+    "name": "白霜の峰 01",
     "element": "dark",
     "enemyLevel": 25,
     "enemyIds": [
@@ -959,944 +1459,1444 @@ window.EXPEDITION_STAGES=[
       "dragon-38",
       "dragon-33"
     ],
-    "sigil": null,
+    "sigil": "berserk",
     "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 468,
-      "coins": 662,
-      "food": 117
-    }
+      "xp": 483,
+      "coins": 402,
+      "food": 115
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      25,
+      26,
+      26
+    ],
+    "enemyScale": 0.981,
+    "enemyAttackScale": 0.966,
+    "enemyDefenseScale": 0.966,
+    "enemySkillChance": 0.43
   },
   {
     "id": 52,
-    "name": "空の旅 52",
+    "name": "白霜の峰 02",
     "element": "water",
-    "enemyLevel": 25,
+    "enemyLevel": 26,
     "enemyIds": [
       "dragon-07",
       "dragon-49",
       "dragon-46"
     ],
-    "sigil": "royal",
+    "sigil": "berserk",
     "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 476,
-      "coins": 674,
-      "food": 119
-    }
+      "xp": 492,
+      "coins": 409,
+      "food": 117
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      26,
+      26,
+      27
+    ],
+    "enemyScale": 0.982,
+    "enemyAttackScale": 0.967,
+    "enemyDefenseScale": 0.967,
+    "enemySkillChance": 0.43
   },
   {
     "id": 53,
-    "name": "空の旅 53",
+    "name": "白霜の峰 03",
     "element": "light",
-    "enemyLevel": 25,
+    "enemyLevel": 26,
     "enemyIds": [
       "dragon-14",
       "dragon-60",
       "dragon-59"
     ],
-    "sigil": null,
+    "sigil": "berserk",
     "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 484,
-      "coins": 686,
-      "food": 121
-    }
+      "xp": 500,
+      "coins": 417,
+      "food": 119
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      26,
+      26,
+      27
+    ],
+    "enemyScale": 0.982,
+    "enemyAttackScale": 0.968,
+    "enemyDefenseScale": 0.968,
+    "enemySkillChance": 0.44
   },
   {
     "id": 54,
-    "name": "空の旅 54",
+    "name": "白霜の峰 04",
     "element": "ice",
-    "enemyLevel": 26,
+    "enemyLevel": 27,
     "enemyIds": [
       "dragon-21",
       "dragon-11",
       "dragon-12"
     ],
-    "sigil": null,
+    "sigil": "berserk",
     "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 492,
-      "coins": 698,
-      "food": 123
-    }
+      "xp": 509,
+      "coins": 424,
+      "food": 121
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      27,
+      28,
+      28
+    ],
+    "enemyScale": 0.983,
+    "enemyAttackScale": 0.969,
+    "enemyDefenseScale": 0.969,
+    "enemySkillChance": 0.44
   },
   {
     "id": 55,
-    "name": "空の旅 55",
+    "name": "白霜の峰 05",
     "element": "wind",
-    "enemyLevel": 26,
+    "enemyLevel": 27,
     "enemyIds": [
       "dragon-28",
       "dragon-22",
       "dragon-25"
     ],
-    "sigil": null,
+    "sigil": "berserk",
     "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 500,
-      "coins": 710,
-      "food": 125
-    }
+      "xp": 517,
+      "coins": 431,
+      "food": 123
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      27,
+      27,
+      28
+    ],
+    "enemyScale": 0.984,
+    "enemyAttackScale": 0.971,
+    "enemyDefenseScale": 0.97,
+    "enemySkillChance": 0.45
   },
   {
     "id": 56,
-    "name": "空の旅 56",
+    "name": "白霜の峰 06",
     "element": "thunder",
-    "enemyLevel": 27,
+    "enemyLevel": 28,
     "enemyIds": [
       "dragon-35",
       "dragon-33",
       "dragon-38"
     ],
-    "sigil": "royal",
+    "sigil": "fortune",
     "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 508,
-      "coins": 722,
-      "food": 127
-    }
+      "xp": 525,
+      "coins": 438,
+      "food": 125
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      28,
+      28,
+      29
+    ],
+    "enemyScale": 0.985,
+    "enemyAttackScale": 0.972,
+    "enemyDefenseScale": 0.97,
+    "enemySkillChance": 0.46
   },
   {
     "id": 57,
-    "name": "空の旅 57",
+    "name": "白霜の峰 07",
     "element": "water",
-    "enemyLevel": 27,
+    "enemyLevel": 28,
     "enemyIds": [
       "dragon-42",
       "dragon-44",
       "dragon-51"
     ],
-    "sigil": null,
+    "sigil": "fortune",
     "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 516,
-      "coins": 734,
-      "food": 129
-    }
+      "xp": 534,
+      "coins": 445,
+      "food": 127
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      28,
+      29,
+      29
+    ],
+    "enemyScale": 0.986,
+    "enemyAttackScale": 0.973,
+    "enemyDefenseScale": 0.971,
+    "enemySkillChance": 0.46
   },
   {
     "id": 58,
-    "name": "空の旅 58",
+    "name": "白霜の峰 08",
     "element": "light",
-    "enemyLevel": 28,
+    "enemyLevel": 29,
     "enemyIds": [
       "dragon-49",
       "dragon-55",
       "dragon-04"
     ],
-    "sigil": null,
+    "sigil": "fortune",
     "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 524,
-      "coins": 746,
-      "food": 131
-    }
+      "xp": 542,
+      "coins": 453,
+      "food": 129
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      29,
+      29,
+      30
+    ],
+    "enemyScale": 0.986,
+    "enemyAttackScale": 0.974,
+    "enemyDefenseScale": 0.972,
+    "enemySkillChance": 0.47
   },
   {
     "id": 59,
-    "name": "空の旅 59",
+    "name": "白霜の峰 09",
     "element": "ice",
-    "enemyLevel": 28,
+    "enemyLevel": 29,
     "enemyIds": [
       "dragon-56",
       "dragon-06",
       "dragon-17"
     ],
-    "sigil": null,
+    "sigil": "fortune",
     "sigilRank": "Hyper",
     "skillLevel": 3,
     "reward": {
-      "xp": 532,
-      "coins": 758,
-      "food": 133
-    }
+      "xp": 551,
+      "coins": 460,
+      "food": 131
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      29,
+      29,
+      30
+    ],
+    "enemyScale": 0.987,
+    "enemyAttackScale": 0.975,
+    "enemyDefenseScale": 0.973,
+    "enemySkillChance": 0.47
   },
   {
     "id": 60,
-    "name": "属性の守護者 60",
+    "name": "白霜の峰 10",
     "element": "earth",
-    "enemyLevel": 29,
+    "enemyLevel": 30,
     "enemyIds": [
       "dragon-03",
       "dragon-17",
       "dragon-30"
     ],
-    "sigil": "royal",
-    "sigilRank": "Hyper",
+    "sigil": "fortune",
+    "sigilRank": "Super",
     "skillLevel": 3,
     "reward": {
-      "xp": 540,
-      "coins": 770,
-      "food": 135
-    }
+      "xp": 559,
+      "coins": 467,
+      "food": 133
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      30,
+      31,
+      31
+    ],
+    "enemyScale": 0.988,
+    "enemyAttackScale": 0.976,
+    "enemyDefenseScale": 0.974,
+    "enemySkillChance": 0.48
   },
   {
     "id": 61,
-    "name": "空の旅 61",
+    "name": "月影の森 01",
     "element": "thunder",
-    "enemyLevel": 29,
+    "enemyLevel": 30,
     "enemyIds": [
       "dragon-10",
       "dragon-29",
       "dragon-44"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "fortune",
+    "sigilRank": "Super",
     "skillLevel": 3,
     "reward": {
-      "xp": 548,
-      "coins": 782,
-      "food": 137
-    }
+      "xp": 567,
+      "coins": 474,
+      "food": 135
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      30,
+      30,
+      31
+    ],
+    "enemyScale": 0.989,
+    "enemyAttackScale": 0.977,
+    "enemyDefenseScale": 0.975,
+    "enemySkillChance": 0.49
   },
   {
     "id": 62,
-    "name": "空の旅 62",
+    "name": "月影の森 02",
     "element": "water",
-    "enemyLevel": 30,
+    "enemyLevel": 31,
     "enemyIds": [
       "dragon-17",
       "dragon-40",
       "dragon-57"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "fortune",
+    "sigilRank": "Super",
     "skillLevel": 3,
     "reward": {
-      "xp": 556,
-      "coins": 794,
-      "food": 139
-    }
+      "xp": 576,
+      "coins": 481,
+      "food": 137
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      31,
+      31,
+      32
+    ],
+    "enemyScale": 0.99,
+    "enemyAttackScale": 0.978,
+    "enemyDefenseScale": 0.976,
+    "enemySkillChance": 0.49
   },
   {
     "id": 63,
-    "name": "空の旅 63",
+    "name": "月影の森 03",
     "element": "light",
-    "enemyLevel": 30,
+    "enemyLevel": 31,
     "enemyIds": [
       "dragon-24",
       "dragon-51",
       "dragon-10"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "fortune",
+    "sigilRank": "Super",
     "skillLevel": 3,
     "reward": {
-      "xp": 564,
-      "coins": 806,
-      "food": 141
-    }
+      "xp": 584,
+      "coins": 489,
+      "food": 139
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      31,
+      32,
+      32
+    ],
+    "enemyScale": 0.99,
+    "enemyAttackScale": 0.979,
+    "enemyDefenseScale": 0.977,
+    "enemySkillChance": 0.5
   },
   {
     "id": 64,
-    "name": "空の旅 64",
+    "name": "月影の森 04",
     "element": "fire",
-    "enemyLevel": 31,
+    "enemyLevel": 32,
     "enemyIds": [
       "dragon-31",
       "dragon-02",
       "dragon-23"
     ],
-    "sigil": "royal",
-    "sigilRank": "Hyper",
-    "skillLevel": 4,
+    "sigil": "recovery",
+    "sigilRank": "Super",
+    "skillLevel": 3,
     "reward": {
-      "xp": 572,
-      "coins": 818,
-      "food": 143
-    }
+      "xp": 593,
+      "coins": 496,
+      "food": 141
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      32,
+      32,
+      33
+    ],
+    "enemyScale": 0.991,
+    "enemyAttackScale": 0.98,
+    "enemyDefenseScale": 0.978,
+    "enemySkillChance": 0.5
   },
   {
     "id": 65,
-    "name": "空の旅 65",
+    "name": "月影の森 05",
     "element": "earth",
-    "enemyLevel": 31,
+    "enemyLevel": 32,
     "enemyIds": [
       "dragon-38",
       "dragon-13",
       "dragon-36"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "recovery",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 580,
-      "coins": 830,
-      "food": 145
-    }
+      "xp": 601,
+      "coins": 503,
+      "food": 143
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      32,
+      32,
+      33
+    ],
+    "enemyScale": 0.992,
+    "enemyAttackScale": 0.982,
+    "enemyDefenseScale": 0.979,
+    "enemySkillChance": 0.51
   },
   {
     "id": 66,
-    "name": "空の旅 66",
+    "name": "月影の森 06",
     "element": "thunder",
-    "enemyLevel": 32,
+    "enemyLevel": 33,
     "enemyIds": [
       "dragon-45",
       "dragon-24",
       "dragon-49"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "recovery",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 588,
-      "coins": 842,
-      "food": 147
-    }
+      "xp": 609,
+      "coins": 510,
+      "food": 145
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      33,
+      34,
+      34
+    ],
+    "enemyScale": 0.993,
+    "enemyAttackScale": 0.983,
+    "enemyDefenseScale": 0.979,
+    "enemySkillChance": 0.52
   },
   {
     "id": 67,
-    "name": "空の旅 67",
+    "name": "月影の森 07",
     "element": "water",
-    "enemyLevel": 32,
+    "enemyLevel": 33,
     "enemyIds": [
       "dragon-52",
       "dragon-35",
       "dragon-02"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "recovery",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 596,
-      "coins": 854,
-      "food": 149
-    }
+      "xp": 618,
+      "coins": 517,
+      "food": 147
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      33,
+      33,
+      34
+    ],
+    "enemyScale": 0.994,
+    "enemyAttackScale": 0.984,
+    "enemyDefenseScale": 0.98,
+    "enemySkillChance": 0.52
   },
   {
     "id": 68,
-    "name": "空の旅 68",
+    "name": "月影の森 08",
     "element": "dark",
-    "enemyLevel": 33,
+    "enemyLevel": 34,
     "enemyIds": [
       "dragon-59",
       "dragon-46",
       "dragon-15"
     ],
-    "sigil": "royal",
-    "sigilRank": "Hyper",
+    "sigil": "recovery",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 604,
-      "coins": 866,
-      "food": 151
-    }
+      "xp": 626,
+      "coins": 525,
+      "food": 149
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      34,
+      34,
+      35
+    ],
+    "enemyScale": 0.994,
+    "enemyAttackScale": 0.985,
+    "enemyDefenseScale": 0.981,
+    "enemySkillChance": 0.53
   },
   {
     "id": 69,
-    "name": "空の旅 69",
+    "name": "月影の森 09",
     "element": "fire",
-    "enemyLevel": 33,
+    "enemyLevel": 34,
     "enemyIds": [
       "dragon-06",
       "dragon-57",
       "dragon-28"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "recovery",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 612,
-      "coins": 878,
-      "food": 153
-    }
+      "xp": 635,
+      "coins": 532,
+      "food": 151
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      34,
+      35,
+      35
+    ],
+    "enemyScale": 0.995,
+    "enemyAttackScale": 0.986,
+    "enemyDefenseScale": 0.982,
+    "enemySkillChance": 0.53
   },
   {
     "id": 70,
-    "name": "属性の守護者 70",
+    "name": "月影の森 10",
     "element": "earth",
-    "enemyLevel": 34,
+    "enemyLevel": 35,
     "enemyIds": [
       "dragon-13",
       "dragon-08",
       "dragon-41"
     ],
-    "sigil": "guardian",
-    "sigilRank": "Hyper",
+    "sigil": "recovery",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 620,
-      "coins": 890,
-      "food": 155
-    }
+      "xp": 643,
+      "coins": 539,
+      "food": 154
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      35,
+      35,
+      36
+    ],
+    "enemyScale": 0.996,
+    "enemyAttackScale": 0.987,
+    "enemyDefenseScale": 0.983,
+    "enemySkillChance": 0.54
   },
   {
     "id": 71,
-    "name": "空の旅 71",
+    "name": "光耀の聖域 01",
     "element": "thunder",
-    "enemyLevel": 34,
+    "enemyLevel": 35,
     "enemyIds": [
       "dragon-20",
       "dragon-19",
       "dragon-54"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "recovery",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 628,
-      "coins": 902,
-      "food": 157
-    }
+      "xp": 651,
+      "coins": 546,
+      "food": 156
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      35,
+      35,
+      36
+    ],
+    "enemyScale": 0.997,
+    "enemyAttackScale": 0.988,
+    "enemyDefenseScale": 0.984,
+    "enemySkillChance": 0.55
   },
   {
     "id": 72,
-    "name": "空の旅 72",
+    "name": "光耀の聖域 02",
     "element": "wind",
-    "enemyLevel": 35,
+    "enemyLevel": 36,
     "enemyIds": [
       "dragon-27",
       "dragon-30",
       "dragon-07"
     ],
-    "sigil": "royal",
-    "sigilRank": "Hyper",
+    "sigil": "piercing",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 636,
-      "coins": 914,
-      "food": 159
-    }
+      "xp": 660,
+      "coins": 553,
+      "food": 158
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      36,
+      37,
+      37
+    ],
+    "enemyScale": 0.998,
+    "enemyAttackScale": 0.989,
+    "enemyDefenseScale": 0.985,
+    "enemySkillChance": 0.55
   },
   {
     "id": 73,
-    "name": "空の旅 73",
+    "name": "光耀の聖域 03",
     "element": "dark",
-    "enemyLevel": 35,
+    "enemyLevel": 36,
     "enemyIds": [
       "dragon-34",
       "dragon-41",
       "dragon-20"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "piercing",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 644,
-      "coins": 926,
-      "food": 161
-    }
+      "xp": 668,
+      "coins": 561,
+      "food": 160
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      36,
+      36,
+      37
+    ],
+    "enemyScale": 0.998,
+    "enemyAttackScale": 0.99,
+    "enemyDefenseScale": 0.986,
+    "enemySkillChance": 0.56
   },
   {
     "id": 74,
-    "name": "空の旅 74",
+    "name": "光耀の聖域 04",
     "element": "fire",
-    "enemyLevel": 36,
+    "enemyLevel": 37,
     "enemyIds": [
       "dragon-41",
       "dragon-52",
       "dragon-33"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "piercing",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 652,
-      "coins": 938,
-      "food": 163
-    }
+      "xp": 677,
+      "coins": 568,
+      "food": 162
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      37,
+      37,
+      38
+    ],
+    "enemyScale": 0.999,
+    "enemyAttackScale": 0.991,
+    "enemyDefenseScale": 0.987,
+    "enemySkillChance": 0.56
   },
   {
     "id": 75,
-    "name": "空の旅 75",
+    "name": "光耀の聖域 05",
     "element": "earth",
-    "enemyLevel": 36,
+    "enemyLevel": 37,
     "enemyIds": [
       "dragon-48",
       "dragon-03",
       "dragon-46"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "piercing",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 660,
-      "coins": 950,
-      "food": 165
-    }
+      "xp": 685,
+      "coins": 575,
+      "food": 164
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      37,
+      38,
+      38
+    ],
+    "enemyScale": 1,
+    "enemyAttackScale": 0.993,
+    "enemyDefenseScale": 0.988,
+    "enemySkillChance": 0.57
   },
   {
     "id": 76,
-    "name": "空の旅 76",
+    "name": "光耀の聖域 06",
     "element": "ice",
-    "enemyLevel": 37,
+    "enemyLevel": 38,
     "enemyIds": [
       "dragon-55",
       "dragon-14",
       "dragon-59"
     ],
-    "sigil": "royal",
-    "sigilRank": "Hyper",
+    "sigil": "piercing",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 668,
-      "coins": 962,
-      "food": 167
-    }
+      "xp": 693,
+      "coins": 582,
+      "food": 166
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      38,
+      38,
+      39
+    ],
+    "enemyScale": 1.001,
+    "enemyAttackScale": 0.994,
+    "enemyDefenseScale": 0.988,
+    "enemySkillChance": 0.58
   },
   {
     "id": 77,
-    "name": "空の旅 77",
+    "name": "光耀の聖域 07",
     "element": "wind",
-    "enemyLevel": 37,
+    "enemyLevel": 38,
     "enemyIds": [
       "dragon-02",
       "dragon-25",
       "dragon-12"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "piercing",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 676,
-      "coins": 974,
-      "food": 169
-    }
+      "xp": 702,
+      "coins": 589,
+      "food": 168
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      38,
+      38,
+      39
+    ],
+    "enemyScale": 1.002,
+    "enemyAttackScale": 0.995,
+    "enemyDefenseScale": 0.989,
+    "enemySkillChance": 0.58
   },
   {
     "id": 78,
-    "name": "空の旅 78",
+    "name": "光耀の聖域 08",
     "element": "dark",
-    "enemyLevel": 37,
+    "enemyLevel": 39,
     "enemyIds": [
       "dragon-09",
       "dragon-36",
       "dragon-25"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "piercing",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 684,
-      "coins": 986,
-      "food": 171
-    }
+      "xp": 710,
+      "coins": 597,
+      "food": 170
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      39,
+      40,
+      40
+    ],
+    "enemyScale": 1.002,
+    "enemyAttackScale": 0.996,
+    "enemyDefenseScale": 0.99,
+    "enemySkillChance": 0.59
   },
   {
     "id": 79,
-    "name": "空の旅 79",
+    "name": "光耀の聖域 09",
     "element": "fire",
-    "enemyLevel": 38,
+    "enemyLevel": 39,
     "enemyIds": [
       "dragon-16",
       "dragon-47",
       "dragon-38"
     ],
-    "sigil": null,
-    "sigilRank": "Hyper",
+    "sigil": "piercing",
+    "sigilRank": "Super",
     "skillLevel": 4,
     "reward": {
-      "xp": 692,
-      "coins": 998,
-      "food": 173
-    }
+      "xp": 719,
+      "coins": 604,
+      "food": 172
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      39,
+      39,
+      40
+    ],
+    "enemyScale": 1.003,
+    "enemyAttackScale": 0.997,
+    "enemyDefenseScale": 0.991,
+    "enemySkillChance": 0.59
   },
   {
     "id": 80,
-    "name": "属性の守護者 80",
+    "name": "光耀の聖域 10",
     "element": "light",
-    "enemyLevel": 38,
+    "enemyLevel": 40,
     "enemyIds": [
       "dragon-23",
       "dragon-58",
       "dragon-51"
     ],
-    "sigil": "vitality",
-    "sigilRank": "Super",
-    "skillLevel": 5,
+    "sigil": "resonance",
+    "sigilRank": "Extreme",
+    "skillLevel": 4,
     "reward": {
-      "xp": 700,
-      "coins": 1010,
-      "food": 175
-    }
+      "xp": 727,
+      "coins": 611,
+      "food": 174
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      40,
+      40,
+      41
+    ],
+    "enemyScale": 1.004,
+    "enemyAttackScale": 0.998,
+    "enemyDefenseScale": 0.992,
+    "enemySkillChance": 0.6
   },
   {
     "id": 81,
-    "name": "空の旅 81",
+    "name": "古竜の遺跡 01",
     "element": "ice",
-    "enemyLevel": 39,
+    "enemyLevel": 40,
     "enemyIds": [
       "dragon-30",
       "dragon-09",
       "dragon-04"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "resonance",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 708,
-      "coins": 1022,
-      "food": 177
-    }
+      "xp": 735,
+      "coins": 618,
+      "food": 176
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      40,
+      41,
+      41
+    ],
+    "enemyScale": 1.005,
+    "enemyAttackScale": 0.999,
+    "enemyDefenseScale": 0.993,
+    "enemySkillChance": 0.61
   },
   {
     "id": 82,
-    "name": "空の旅 82",
+    "name": "古竜の遺跡 02",
     "element": "wind",
-    "enemyLevel": 39,
+    "enemyLevel": 41,
     "enemyIds": [
       "dragon-37",
       "dragon-20",
       "dragon-17"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "resonance",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 716,
-      "coins": 1034,
-      "food": 179
-    }
+      "xp": 744,
+      "coins": 625,
+      "food": 178
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      41,
+      41,
+      42
+    ],
+    "enemyScale": 1.006,
+    "enemyAttackScale": 1,
+    "enemyDefenseScale": 0.994,
+    "enemySkillChance": 0.61
   },
   {
     "id": 83,
-    "name": "空の旅 83",
+    "name": "古竜の遺跡 03",
     "element": "dark",
-    "enemyLevel": 40,
+    "enemyLevel": 41,
     "enemyIds": [
       "dragon-44",
       "dragon-31",
       "dragon-30"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "resonance",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 724,
-      "coins": 1046,
-      "food": 181
-    }
+      "xp": 752,
+      "coins": 633,
+      "food": 180
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      41,
+      41,
+      42
+    ],
+    "enemyScale": 1.006,
+    "enemyAttackScale": 1.001,
+    "enemyDefenseScale": 0.995,
+    "enemySkillChance": 0.62
   },
   {
     "id": 84,
-    "name": "空の旅 84",
+    "name": "古竜の遺跡 04",
     "element": "water",
-    "enemyLevel": 40,
+    "enemyLevel": 42,
     "enemyIds": [
       "dragon-51",
       "dragon-42",
       "dragon-43"
     ],
-    "sigil": "royal",
-    "sigilRank": "Super",
+    "sigil": "resonance",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 732,
-      "coins": 1058,
-      "food": 183
-    }
+      "xp": 761,
+      "coins": 640,
+      "food": 182
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      42,
+      43,
+      43
+    ],
+    "enemyScale": 1.007,
+    "enemyAttackScale": 1.002,
+    "enemyDefenseScale": 0.996,
+    "enemySkillChance": 0.62
   },
   {
     "id": 85,
-    "name": "空の旅 85",
+    "name": "古竜の遺跡 05",
     "element": "light",
-    "enemyLevel": 41,
+    "enemyLevel": 42,
     "enemyIds": [
       "dragon-58",
       "dragon-53",
       "dragon-56"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "resonance",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 740,
-      "coins": 1070,
-      "food": 185
-    }
+      "xp": 769,
+      "coins": 647,
+      "food": 184
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      42,
+      42,
+      43
+    ],
+    "enemyScale": 1.008,
+    "enemyAttackScale": 1.004,
+    "enemyDefenseScale": 0.997,
+    "enemySkillChance": 0.63
   },
   {
     "id": 86,
-    "name": "空の旅 86",
+    "name": "古竜の遺跡 06",
     "element": "ice",
-    "enemyLevel": 41,
+    "enemyLevel": 43,
     "enemyIds": [
       "dragon-05",
       "dragon-04",
       "dragon-09"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "resonance",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 748,
-      "coins": 1082,
-      "food": 187
-    }
+      "xp": 777,
+      "coins": 654,
+      "food": 186
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      43,
+      43,
+      44
+    ],
+    "enemyScale": 1.009,
+    "enemyAttackScale": 1.005,
+    "enemyDefenseScale": 0.997,
+    "enemySkillChance": 0.64
   },
   {
     "id": 87,
-    "name": "空の旅 87",
+    "name": "古竜の遺跡 07",
     "element": "wind",
-    "enemyLevel": 42,
+    "enemyLevel": 43,
     "enemyIds": [
       "dragon-12",
       "dragon-15",
       "dragon-22"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "resonance",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 756,
-      "coins": 1094,
-      "food": 189
-    }
+      "xp": 786,
+      "coins": 661,
+      "food": 188
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      43,
+      44,
+      44
+    ],
+    "enemyScale": 1.01,
+    "enemyAttackScale": 1.006,
+    "enemyDefenseScale": 0.998,
+    "enemySkillChance": 0.64
   },
   {
     "id": 88,
-    "name": "空の旅 88",
+    "name": "古竜の遺跡 08",
     "element": "thunder",
-    "enemyLevel": 42,
+    "enemyLevel": 44,
     "enemyIds": [
       "dragon-19",
       "dragon-26",
       "dragon-35"
     ],
-    "sigil": "royal",
-    "sigilRank": "Super",
+    "sigil": "fortress",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 764,
-      "coins": 1106,
-      "food": 191
-    }
+      "xp": 794,
+      "coins": 669,
+      "food": 190
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      44,
+      44,
+      45
+    ],
+    "enemyScale": 1.01,
+    "enemyAttackScale": 1.007,
+    "enemyDefenseScale": 0.999,
+    "enemySkillChance": 0.65
   },
   {
     "id": 89,
-    "name": "空の旅 89",
+    "name": "古竜の遺跡 09",
     "element": "water",
-    "enemyLevel": 43,
+    "enemyLevel": 44,
     "enemyIds": [
       "dragon-26",
       "dragon-37",
       "dragon-48"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "fortress",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 772,
-      "coins": 1118,
-      "food": 193
-    }
+      "xp": 803,
+      "coins": 676,
+      "food": 192
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      44,
+      44,
+      45
+    ],
+    "enemyScale": 1.011,
+    "enemyAttackScale": 1.008,
+    "enemyDefenseScale": 1,
+    "enemySkillChance": 0.65
   },
   {
     "id": 90,
-    "name": "属性の守護者 90",
+    "name": "古竜の遺跡 10",
     "element": "light",
-    "enemyLevel": 43,
+    "enemyLevel": 45,
     "enemyIds": [
       "dragon-33",
       "dragon-48",
       "dragon-01"
     ],
-    "sigil": "swift",
-    "sigilRank": "Super",
+    "sigil": "fortress",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 780,
-      "coins": 1130,
-      "food": 195
-    }
+      "xp": 811,
+      "coins": 683,
+      "food": 194
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      45,
+      46,
+      46
+    ],
+    "enemyScale": 1.012,
+    "enemyAttackScale": 1.009,
+    "enemyDefenseScale": 1.001,
+    "enemySkillChance": 0.66
   },
   {
     "id": 91,
-    "name": "空の旅 91",
+    "name": "天空の終極 01",
     "element": "ice",
-    "enemyLevel": 44,
+    "enemyLevel": 45,
     "enemyIds": [
       "dragon-40",
       "dragon-59",
       "dragon-14"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "fortress",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 788,
-      "coins": 1142,
+      "xp": 819,
+      "coins": 690,
       "food": 197
-    }
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      45,
+      45,
+      46
+    ],
+    "enemyScale": 1.013,
+    "enemyAttackScale": 1.01,
+    "enemyDefenseScale": 1.002,
+    "enemySkillChance": 0.67
   },
   {
     "id": 92,
-    "name": "空の旅 92",
+    "name": "天空の終極 02",
     "element": "earth",
-    "enemyLevel": 44,
+    "enemyLevel": 46,
     "enemyIds": [
       "dragon-47",
       "dragon-10",
       "dragon-27"
     ],
-    "sigil": "royal",
-    "sigilRank": "Super",
+    "sigil": "fortress",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 796,
-      "coins": 1154,
+      "xp": 828,
+      "coins": 697,
       "food": 199
-    }
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      46,
+      46,
+      47
+    ],
+    "enemyScale": 1.014,
+    "enemyAttackScale": 1.011,
+    "enemyDefenseScale": 1.003,
+    "enemySkillChance": 0.67
   },
   {
     "id": 93,
-    "name": "空の旅 93",
+    "name": "天空の終極 03",
     "element": "thunder",
-    "enemyLevel": 45,
+    "enemyLevel": 46,
     "enemyIds": [
       "dragon-54",
       "dragon-21",
       "dragon-40"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "fortress",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 804,
-      "coins": 1166,
+      "xp": 836,
+      "coins": 705,
       "food": 201
-    }
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      46,
+      47,
+      47
+    ],
+    "enemyScale": 1.014,
+    "enemyAttackScale": 1.012,
+    "enemyDefenseScale": 1.004,
+    "enemySkillChance": 0.68
   },
   {
     "id": 94,
-    "name": "空の旅 94",
+    "name": "天空の終極 04",
     "element": "water",
-    "enemyLevel": 45,
+    "enemyLevel": 47,
     "enemyIds": [
       "dragon-01",
       "dragon-32",
       "dragon-53"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "fortress",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 812,
-      "coins": 1178,
+      "xp": 845,
+      "coins": 712,
       "food": 203
-    }
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      47,
+      47,
+      48
+    ],
+    "enemyScale": 1.015,
+    "enemyAttackScale": 1.013,
+    "enemyDefenseScale": 1.005,
+    "enemySkillChance": 0.68
   },
   {
     "id": 95,
-    "name": "空の旅 95",
+    "name": "天空の終極 05",
     "element": "light",
-    "enemyLevel": 46,
+    "enemyLevel": 47,
     "enemyIds": [
       "dragon-08",
       "dragon-43",
       "dragon-06"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "fortress",
+    "sigilRank": "Extreme",
     "skillLevel": 5,
     "reward": {
-      "xp": 820,
-      "coins": 1190,
+      "xp": 853,
+      "coins": 719,
       "food": 205
-    }
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      47,
+      47,
+      48
+    ],
+    "enemyScale": 1.016,
+    "enemyAttackScale": 1.014,
+    "enemyDefenseScale": 1.006,
+    "enemySkillChance": 0.69
   },
   {
     "id": 96,
-    "name": "空の旅 96",
+    "name": "天空の終極 06",
     "element": "fire",
-    "enemyLevel": 46,
+    "enemyLevel": 48,
     "enemyIds": [
       "dragon-15",
       "dragon-54",
       "dragon-19"
     ],
-    "sigil": "royal",
-    "sigilRank": "Super",
-    "skillLevel": 6,
+    "sigil": "vampire",
+    "sigilRank": "Extreme",
+    "skillLevel": 5,
     "reward": {
-      "xp": 828,
-      "coins": 1202,
+      "xp": 861,
+      "coins": 726,
       "food": 207
-    }
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      48,
+      49,
+      49
+    ],
+    "enemyScale": 1.017,
+    "enemyAttackScale": 1.016,
+    "enemyDefenseScale": 1.006,
+    "enemySkillChance": 0.7
   },
   {
     "id": 97,
-    "name": "空の旅 97",
+    "name": "天空の終極 07",
     "element": "earth",
-    "enemyLevel": 47,
+    "enemyLevel": 48,
     "enemyIds": [
       "dragon-22",
       "dragon-05",
       "dragon-32"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "vampire",
+    "sigilRank": "Extreme",
     "skillLevel": 6,
     "reward": {
-      "xp": 836,
-      "coins": 1214,
+      "xp": 870,
+      "coins": 733,
       "food": 209
-    }
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      48,
+      48,
+      49
+    ],
+    "enemyScale": 1.018,
+    "enemyAttackScale": 1.017,
+    "enemyDefenseScale": 1.007,
+    "enemySkillChance": 0.7
   },
   {
     "id": 98,
-    "name": "空の旅 98",
+    "name": "天空の終極 08",
     "element": "thunder",
-    "enemyLevel": 47,
+    "enemyLevel": 49,
     "enemyIds": [
       "dragon-29",
       "dragon-16",
       "dragon-45"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "vampire",
+    "sigilRank": "Extreme",
     "skillLevel": 6,
     "reward": {
-      "xp": 844,
-      "coins": 1226,
+      "xp": 878,
+      "coins": 741,
       "food": 211
-    }
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      49,
+      49,
+      50
+    ],
+    "enemyScale": 1.018,
+    "enemyAttackScale": 1.018,
+    "enemyDefenseScale": 1.008,
+    "enemySkillChance": 0.71
   },
   {
     "id": 99,
-    "name": "空の旅 99",
+    "name": "天空の終極 09",
     "element": "water",
-    "enemyLevel": 48,
+    "enemyLevel": 49,
     "enemyIds": [
       "dragon-36",
       "dragon-27",
       "dragon-58"
     ],
-    "sigil": null,
-    "sigilRank": "Super",
+    "sigil": "vampire",
+    "sigilRank": "Extreme",
     "skillLevel": 6,
     "reward": {
-      "xp": 852,
-      "coins": 1238,
+      "xp": 887,
+      "coins": 748,
       "food": 213
-    }
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      49,
+      50,
+      50
+    ],
+    "enemyScale": 1.019,
+    "enemyAttackScale": 1.019,
+    "enemyDefenseScale": 1.009,
+    "enemySkillChance": 0.71
   },
   {
     "id": 100,
-    "name": "最終試練",
+    "name": "天空の終極 10",
     "element": "dark",
-    "enemyLevel": 48,
+    "enemyLevel": 50,
     "enemyIds": [
       "dragon-43",
       "dragon-38",
       "dragon-11"
     ],
-    "sigil": "elemental",
+    "sigil": "vampire",
     "sigilRank": "Extreme",
     "skillLevel": 6,
     "reward": {
-      "xp": 860,
-      "coins": 1250,
+      "xp": 895,
+      "coins": 755,
       "food": 215
-    }
+    },
+    "enemyCount": 3,
+    "enemyLevels": [
+      50,
+      50,
+      50
+    ],
+    "enemyScale": 1.02,
+    "enemyAttackScale": 1.02,
+    "enemyDefenseScale": 1.01,
+    "enemySkillChance": 0.72
   }
 ];

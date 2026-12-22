@@ -17,3 +17,59 @@
 .christmas-card{margin-top:18px;border-color:#dce4f0;background:linear-gradient(145deg,#fff,#f3f7fc)}
 .christmas-dragon img{filter:drop-shadow(0 7px 8px #263e5b30)}
 @media(max-width:700px){.sigil-type{min-height:110px;padding:11px}.sigil-type img{width:42px;height:42px}}
+/* Battlefield-integrated combat controls and elemental wave projectiles */
+.team-stage{position:relative;overflow:hidden;padding-bottom:16px;background:radial-gradient(ellipse at 50% 48%,#f8fbff 0%,#dce8f3 72%,#c9d9e8 100%);border:1px solid #b8cde0;border-radius:20px;box-shadow:inset 0 0 45px #527da51c}
+.battlefield-controls{position:relative;z-index:4;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px;margin:14px 10px 2px;padding:11px 12px;background:linear-gradient(100deg,#d6e4f1d9,#edf4fad9);border:1px solid #b8cde0;border-radius:16px;box-shadow:0 5px 18px #25435e20;backdrop-filter:blur(5px)}
+.battlefield-controls .action-dragon{display:flex;align-items:center;gap:8px;margin-right:8px;color:#36536f;font-size:12px}
+.battlefield-controls .action-dragon img{width:36px;height:36px;filter:drop-shadow(0 2px 3px #243d5540)}
+.battlefield-controls button{padding:10px 17px;border-radius:11px;font-size:11px}
+.battlefield-controls .primary{background:linear-gradient(125deg,#3c6897,#75a5cf);color:white}
+.battle-result{font-size:17px;font-weight:900;color:#365f88;padding:0 14px}
+.battle-wave{position:absolute;z-index:8;width:24px;height:24px;pointer-events:none;transform:translate(-50%,-50%);animation:wave-flight .55s cubic-bezier(.2,.7,.2,1) forwards}
+.battle-wave i{position:absolute;inset:0;border:3px solid var(--wave-color,#f6a45c);border-radius:50%;box-shadow:0 0 12px var(--wave-glow,#f6a45c99);animation:wave-ring .55s ease-out forwards}
+.battle-wave i:nth-child(2){animation-delay:.07s}.battle-wave i:nth-child(3){animation-delay:.14s}
+.wave-fire{--wave-color:#ff8747;--wave-glow:#ff8b45aa}.wave-water{--wave-color:#45b9e8;--wave-glow:#45b9e8aa}.wave-wind{--wave-color:#79cda6;--wave-glow:#79cda6aa}.wave-earth{--wave-color:#a58b61;--wave-glow:#a58b61aa}.wave-light{--wave-color:#ffe17a;--wave-glow:#ffe17aaa}.wave-dark{--wave-color:#9674c8;--wave-glow:#9674c8aa}.wave-thunder{--wave-color:#f2dc54;--wave-glow:#f2dc54aa}.wave-ice{--wave-color:#8be4f2;--wave-glow:#8be4f2aa}.wave-ancient{--wave-color:#d19bdf;--wave-glow:#d19bdfaa}
+@keyframes wave-flight{0%{transform:translate(-50%,-50%) scale(.5);opacity:.2}20%{opacity:1}100%{transform:translate(calc(-50% + var(--wave-x)),calc(-50% + var(--wave-y))) scale(1.5);opacity:.9}}
+@keyframes wave-ring{0%{transform:scale(.3);opacity:.95}100%{transform:scale(2.8);opacity:0}}
+@media(max-width:700px){.battlefield-controls{gap:7px;margin:10px 5px 0;padding:9px}.battlefield-controls .action-dragon{width:100%;justify-content:center;margin:0}.battlefield-controls button{flex:1}}
+/* Battlefield-integrated combat controls and elemental wave projectiles */
+.team-stage{position:relative;overflow:hidden;padding-bottom:16px;background:radial-gradient(ellipse at 50% 48%,#f8fbff 0%,#dce8f3 72%,#c9d9e8 100%);border:1px solid #b8cde0;border-radius:20px;box-shadow:inset 0 0 45px #527da51c}
+.battlefield-controls{position:relative;z-index:4;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px;margin:14px 10px 2px;padding:11px 12px;background:linear-gradient(100deg,#d6e4f1d9,#edf4fad9);border:1px solid #b8cde0;border-radius:16px;box-shadow:0 5px 18px #25435e20;backdrop-filter:blur(5px)}
+.battlefield-controls .action-dragon{display:flex;align-items:center;gap:8px;margin-right:8px;color:#36536f;font-size:12px}.battlefield-controls .action-dragon img{width:36px;height:36px;filter:drop-shadow(0 2px 3px #243d5540)}
+.battlefield-controls button{padding:10px 17px;border-radius:11px;font-size:11px}.battlefield-controls .primary{background:linear-gradient(125deg,#3c6897,#75a5cf);color:white}.battle-result{font-size:17px;font-weight:900;color:#365f88;padding:0 14px}
+.battle-wave{position:absolute;z-index:8;width:24px;height:24px;pointer-events:none;transform:translate(-50%,-50%);animation:wave-flight .55s cubic-bezier(.2,.7,.2,1) forwards}.battle-wave i{position:absolute;inset:0;border:3px solid var(--wave-color,#f6a45c);border-radius:50%;box-shadow:0 0 12px var(--wave-glow,#f6a45c99);animation:wave-ring .55s ease-out forwards}.battle-wave i:nth-child(2){animation-delay:.07s}.battle-wave i:nth-child(3){animation-delay:.14s}
+.wave-fire{--wave-color:#ff8747;--wave-glow:#ff8b45aa}.wave-water{--wave-color:#45b9e8;--wave-glow:#45b9e8aa}.wave-wind{--wave-color:#79cda6;--wave-glow:#79cda6aa}.wave-earth{--wave-color:#a58b61;--wave-glow:#a58b61aa}.wave-light{--wave-color:#ffe17a;--wave-glow:#ffe17aaa}.wave-dark{--wave-color:#9674c8;--wave-glow:#9674c8aa}.wave-thunder{--wave-color:#f2dc54;--wave-glow:#f2dc54aa}.wave-ice{--wave-color:#8be4f2;--wave-glow:#8be4f2aa}.wave-ancient{--wave-color:#d19bdf;--wave-glow:#d19bdfaa}
+@keyframes wave-flight{0%{transform:translate(-50%,-50%) scale(.5);opacity:.2}20%{opacity:1}100%{transform:translate(calc(-50% + var(--wave-x)),calc(-50% + var(--wave-y))) scale(1.5);opacity:.9}}@keyframes wave-ring{0%{transform:scale(.3);opacity:.95}100%{transform:scale(2.8);opacity:0}}
+@media(max-width:700px){.battlefield-controls{gap:7px;margin:10px 5px 0;padding:9px}.battlefield-controls .action-dragon{width:100%;justify-content:center;margin:0}.battlefield-controls button{flex:1}}
+
+/* Dragon Battle v1.0: ground-based arena; dragon sprites never sit in white cards. */
+.battlefield.team-stage{position:relative;isolation:isolate;overflow:hidden;min-height:510px;padding:18px 14px 16px;border:1px solid #8ca6bd;border-radius:24px;background:linear-gradient(180deg,#a9d3ed 0%,#d7e8e9 44%,#a9c5a9 45%,#789b78 100%);box-shadow:inset 0 -26px 0 #607f61,0 12px 28px #203b5220}
+.battlefield-sky{position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 18% 15%,#fff9 0 7%,transparent 22%),radial-gradient(ellipse at 78% 20%,#fff8 0 6%,transparent 19%),linear-gradient(180deg,transparent 0 54%,#6b956c35 54% 100%)}
+.battlefield-side{position:relative;z-index:2}.battlefield-side h3{margin:0 0 8px;color:#28445b;text-shadow:0 1px 0 #fff8;font-size:13px}
+.battlefield .team-row{display:flex;justify-content:space-evenly;align-items:flex-end;gap:12px;min-height:150px}
+.battlefield .team-fighter{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;flex:1;max-width:190px;min-width:0;padding:4px 5px 12px;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:#20384b;text-shadow:0 1px 2px #fff9;overflow:visible}
+.battlefield .team-fighter:after{content:"";position:absolute;z-index:-1;bottom:8px;left:18%;width:64%;height:13px;border-radius:50%;background:#233c2b55;filter:blur(5px)}
+.battlefield .team-fighter>img:first-child{width:100%;height:118px;object-fit:contain;filter:drop-shadow(0 8px 5px #1c344a55);transform:translateY(0);transition:transform .18s}
+.battlefield .team-fighter.selected>img:first-child{transform:translateY(-7px);filter:drop-shadow(0 0 9px #fff) drop-shadow(0 8px 5px #1c344a55)}
+.battlefield .team-fighter b,.battlefield .team-fighter small{position:relative;z-index:1;background:#edf6e9b8;border-radius:7px;padding:2px 6px;font-size:10px}
+.battlefield .team-fighter .element-icons,.battlefield .team-fighter .sigil-badge{position:relative;z-index:1}
+.battlefield .team-fighter .hpbar{width:88%;background:#dce6df;border:1px solid #ffffffaa}
+.battlefield .battlefield-mid{height:65px;display:flex;align-items:center;justify-content:center;position:relative;color:#34516b;font-weight:900;text-shadow:0 1px #fff}
+.battlefield-mid i{position:absolute;left:8%;right:8%;bottom:10px;height:2px;background:linear-gradient(90deg,transparent,#fff9,#fff9,transparent)}
+.battlefield .battlefield-controls{position:relative;z-index:5;margin:10px 0 0;background:#edf5f0d9;border-color:#9bb5a5}
+.battlefield .battle-result{color:#294d3a}
+.battle-wave{z-index:8;width:34px;height:34px;pointer-events:none;transform:translate(-50%,-50%);animation:elemental-flight .72s cubic-bezier(.18,.72,.24,1) forwards}
+.battle-wave i{position:absolute;inset:0;border:0;border-radius:0;box-shadow:none;animation:none}
+.battle-wave:before,.battle-wave:after{content:"";position:absolute;inset:0;display:block}
+.wave-fire:before{background:linear-gradient(135deg,transparent 25%,#ffb044 27% 42%,#f04c27 45% 63%,transparent 66%);clip-path:polygon(0 65%,35% 40%,30% 10%,65% 30%,100% 0,78% 62%,100% 90%,48% 78%,20% 100%);filter:drop-shadow(0 0 8px #ff6b28)}
+.wave-water:before{border-radius:70% 15% 70% 15%;background:linear-gradient(135deg,#d7faff,#36bde8 55%,#1672bb);transform:rotate(45deg) scale(.8);box-shadow:0 0 12px #55d7ff}
+.wave-wind:before{border:5px solid #8de5bd;border-left-color:transparent;border-bottom-color:transparent;border-radius:50%;transform:rotate(35deg) scaleX(1.5);box-shadow:0 0 9px #7de2b8}
+.wave-earth:before{background:linear-gradient(145deg,#c6ad7a,#79613d);clip-path:polygon(50% 0,90% 28%,78% 78%,48% 100%,12% 70%,8% 30%);filter:drop-shadow(0 0 5px #a68a5b)}
+.wave-light:before{background:#fff5b8;clip-path:polygon(50% 0,62% 37%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 37%);filter:drop-shadow(0 0 11px #fff3a0)}
+.wave-dark:before{background:radial-gradient(ellipse,#4d326e 0 20%,#1d1736 55%,transparent 72%);border-radius:50%;box-shadow:0 0 15px #8b5bc9}
+.wave-thunder:before{background:#fff49a;clip-path:polygon(58% 0,27% 54%,49% 54%,35% 100%,82% 39%,59% 39%);filter:drop-shadow(0 0 9px #ffdf38)}
+.wave-ice:before{background:linear-gradient(135deg,#f2ffff,#76d9ed);clip-path:polygon(50% 0,62% 34%,100% 50%,62% 64%,50% 100%,38% 64%,0 50%,38% 34%);filter:drop-shadow(0 0 8px #9cefff)}
+.wave-ancient:before{border:5px double #d9a7ee;border-radius:50%;box-shadow:inset 0 0 8px #a56ac9,0 0 12px #c88ee8}
+@keyframes elemental-flight{0%{transform:translate(-50%,-50%) scale(.35) rotate(-25deg);opacity:0}15%{opacity:1}100%{transform:translate(calc(-50% + var(--wave-x)),calc(-50% + var(--wave-y))) scale(1.45) rotate(55deg);opacity:.95}}
+.stage-detail{padding:10px 13px;margin:12px 0;border-left:4px solid #7099bd;background:#f0f5fa;border-radius:8px}.stage-detail p{margin:5px 0;font-size:12px;color:#536a80}
+@media(max-width:650px){.battlefield.team-stage{min-height:440px;padding:13px 8px}.battlefield .team-row{min-height:122px;gap:3px}.battlefield .team-fighter{padding:3px 1px 9px}.battlefield .team-fighter>img:first-child{height:84px}.battlefield .team-fighter b,.battlefield .team-fighter small{font-size:8px;padding:2px 3px}.battlefield .battlefield-mid{height:48px}}

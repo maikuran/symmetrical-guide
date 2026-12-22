@@ -58,3 +58,9 @@
 - Recovery restores 2.5% of maximum HP at the start of each action. Piercing ignores 22% of the target's defense contribution. Elemental and Resonance increase skill damage. Vampire restores 8% of damage dealt.
 - The Crionox gift is separate from the daily draw: every player can claim dragon-61 once from Dec 22 through Dec 25, 2026 (Japan time). The daily draw selects one non-repeating dragon from dragon-62 through dragon-70.
 - Dragon-62 through dragon-70 were redrawn using the same 250×250 portrait framing, line weight, body proportions, face treatment, and shading conventions as the original roster, with individual wing, crest, tail, and ornament silhouettes.
+
+## 2026-12-22 authored expedition stages and potion nerf
+
+- All 100 expedition stages store explicit enemy count, each enemy level, HP scale, attack scale, defense scale, skill level, skill activation chance, sigil, and rewards in `js/stages.js`.
+- Expedition enemies no longer scale from the player level or selected dragons’ average level. Replaying a stage always uses the same authored encounter values.
+- The 100-coin experience potion now grants 100 EXP instead of 250 EXP. Its purchase price remains 100 coins.
