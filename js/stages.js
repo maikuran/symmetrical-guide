@@ -1,7 +1,7 @@
 window.EXPEDITION_STAGES=[
   {
     "id": 1,
-    "name": "風渡りの草原 01",
+    "name": "かぜわたりのそうげん 01",
     "element": "earth",
     "enemyLevel": 1,
     "enemyIds": [
@@ -30,7 +30,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 2,
-    "name": "風渡りの草原 02",
+    "name": "かぜわたりのそうげん 02",
     "element": "thunder",
     "enemyLevel": 1,
     "enemyIds": [
@@ -59,7 +59,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 3,
-    "name": "風渡りの草原 03",
+    "name": "かぜわたりのそうげん 03",
     "element": "water",
     "enemyLevel": 1,
     "enemyIds": [
@@ -88,7 +88,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 4,
-    "name": "風渡りの草原 04",
+    "name": "かぜわたりのそうげん 04",
     "element": "dark",
     "enemyLevel": 2,
     "enemyIds": [
@@ -117,7 +117,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 5,
-    "name": "風渡りの草原 05",
+    "name": "かぜわたりのそうげん 05",
     "element": "fire",
     "enemyLevel": 2,
     "enemyIds": [
@@ -146,7 +146,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 6,
-    "name": "風渡りの草原 06",
+    "name": "かぜわたりのそうげん 06",
     "element": "earth",
     "enemyLevel": 3,
     "enemyIds": [
@@ -175,7 +175,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 7,
-    "name": "風渡りの草原 07",
+    "name": "かぜわたりのそうげん 07",
     "element": "thunder",
     "enemyLevel": 3,
     "enemyIds": [
@@ -204,7 +204,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 8,
-    "name": "風渡りの草原 08",
+    "name": "かぜわたりのそうげん 08",
     "element": "wind",
     "enemyLevel": 4,
     "enemyIds": [
@@ -233,7 +233,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 9,
-    "name": "風渡りの草原 09",
+    "name": "かぜわたりのそうげん 09",
     "element": "dark",
     "enemyLevel": 4,
     "enemyIds": [
@@ -262,7 +262,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 10,
-    "name": "風渡りの草原 10",
+    "name": "かぜわたりのそうげん 10",
     "element": "fire",
     "enemyLevel": 5,
     "enemyIds": [
@@ -291,7 +291,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 11,
-    "name": "蒼潮の入り江 01",
+    "name": "そうちょうのいりえ 01",
     "element": "earth",
     "enemyLevel": 5,
     "enemyIds": [
@@ -320,7 +320,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 12,
-    "name": "蒼潮の入り江 02",
+    "name": "そうちょうのいりえ 02",
     "element": "ice",
     "enemyLevel": 6,
     "enemyIds": [
@@ -349,7 +349,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 13,
-    "name": "蒼潮の入り江 03",
+    "name": "そうちょうのいりえ 03",
     "element": "wind",
     "enemyLevel": 6,
     "enemyIds": [
@@ -378,7 +378,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 14,
-    "name": "蒼潮の入り江 04",
+    "name": "そうちょうのいりえ 04",
     "element": "dark",
     "enemyLevel": 7,
     "enemyIds": [
@@ -407,7 +407,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 15,
-    "name": "蒼潮の入り江 05",
+    "name": "そうちょうのいりえ 05",
     "element": "fire",
     "enemyLevel": 7,
     "enemyIds": [
@@ -436,7 +436,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 16,
-    "name": "蒼潮の入り江 06",
+    "name": "そうちょうのいりえ 06",
     "element": "light",
     "enemyLevel": 8,
     "enemyIds": [
@@ -465,7 +465,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 17,
-    "name": "蒼潮の入り江 07",
+    "name": "そうちょうのいりえ 07",
     "element": "ice",
     "enemyLevel": 8,
     "enemyIds": [
@@ -494,7 +494,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 18,
-    "name": "蒼潮の入り江 08",
+    "name": "そうちょうのいりえ 08",
     "element": "wind",
     "enemyLevel": 9,
     "enemyIds": [
@@ -523,7 +523,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 19,
-    "name": "蒼潮の入り江 09",
+    "name": "そうちょうのいりえ 09",
     "element": "dark",
     "enemyLevel": 9,
     "enemyIds": [
@@ -552,7 +552,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 20,
-    "name": "蒼潮の入り江 10",
+    "name": "そうちょうのいりえ 10",
     "element": "water",
     "enemyLevel": 10,
     "enemyIds": [
@@ -581,7 +581,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 21,
-    "name": "紅蓮火山帯 01",
+    "name": "ぐれんかざんたい 01",
     "element": "light",
     "enemyLevel": 10,
     "enemyIds": [
@@ -610,7 +610,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 22,
-    "name": "紅蓮火山帯 02",
+    "name": "ぐれんかざんたい 02",
     "element": "ice",
     "enemyLevel": 11,
     "enemyIds": [
@@ -639,7 +639,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 23,
-    "name": "紅蓮火山帯 03",
+    "name": "ぐれんかざんたい 03",
     "element": "wind",
     "enemyLevel": 11,
     "enemyIds": [
@@ -668,7 +668,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 24,
-    "name": "紅蓮火山帯 04",
+    "name": "ぐれんかざんたい 04",
     "element": "thunder",
     "enemyLevel": 12,
     "enemyIds": [
@@ -697,7 +697,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 25,
-    "name": "紅蓮火山帯 05",
+    "name": "ぐれんかざんたい 05",
     "element": "water",
     "enemyLevel": 12,
     "enemyIds": [
@@ -726,7 +726,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 26,
-    "name": "紅蓮火山帯 06",
+    "name": "ぐれんかざんたい 06",
     "element": "light",
     "enemyLevel": 13,
     "enemyIds": [
@@ -755,7 +755,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 27,
-    "name": "紅蓮火山帯 07",
+    "name": "ぐれんかざんたい 07",
     "element": "ice",
     "enemyLevel": 13,
     "enemyIds": [
@@ -784,7 +784,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 28,
-    "name": "紅蓮火山帯 08",
+    "name": "ぐれんかざんたい 08",
     "element": "earth",
     "enemyLevel": 14,
     "enemyIds": [
@@ -813,7 +813,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 29,
-    "name": "紅蓮火山帯 09",
+    "name": "ぐれんかざんたい 09",
     "element": "thunder",
     "enemyLevel": 14,
     "enemyIds": [
@@ -842,7 +842,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 30,
-    "name": "紅蓮火山帯 10",
+    "name": "ぐれんかざんたい 10",
     "element": "water",
     "enemyLevel": 15,
     "enemyIds": [
@@ -871,7 +871,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 31,
-    "name": "琥珀の峡谷 01",
+    "name": "こはくのきょうこく 01",
     "element": "light",
     "enemyLevel": 15,
     "enemyIds": [
@@ -900,7 +900,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 32,
-    "name": "琥珀の峡谷 02",
+    "name": "こはくのきょうこく 02",
     "element": "fire",
     "enemyLevel": 16,
     "enemyIds": [
@@ -929,7 +929,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 33,
-    "name": "琥珀の峡谷 03",
+    "name": "こはくのきょうこく 03",
     "element": "earth",
     "enemyLevel": 16,
     "enemyIds": [
@@ -958,7 +958,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 34,
-    "name": "琥珀の峡谷 04",
+    "name": "こはくのきょうこく 04",
     "element": "thunder",
     "enemyLevel": 17,
     "enemyIds": [
@@ -987,7 +987,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 35,
-    "name": "琥珀の峡谷 05",
+    "name": "こはくのきょうこく 05",
     "element": "water",
     "enemyLevel": 17,
     "enemyIds": [
@@ -1016,7 +1016,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 36,
-    "name": "琥珀の峡谷 06",
+    "name": "こはくのきょうこく 06",
     "element": "dark",
     "enemyLevel": 18,
     "enemyIds": [
@@ -1045,7 +1045,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 37,
-    "name": "琥珀の峡谷 07",
+    "name": "こはくのきょうこく 07",
     "element": "fire",
     "enemyLevel": 18,
     "enemyIds": [
@@ -1074,7 +1074,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 38,
-    "name": "琥珀の峡谷 08",
+    "name": "こはくのきょうこく 08",
     "element": "earth",
     "enemyLevel": 19,
     "enemyIds": [
@@ -1103,7 +1103,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 39,
-    "name": "琥珀の峡谷 09",
+    "name": "こはくのきょうこく 09",
     "element": "thunder",
     "enemyLevel": 19,
     "enemyIds": [
@@ -1132,7 +1132,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 40,
-    "name": "琥珀の峡谷 10",
+    "name": "こはくのきょうこく 10",
     "element": "wind",
     "enemyLevel": 20,
     "enemyIds": [
@@ -1161,7 +1161,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 41,
-    "name": "雷鳴の高原 01",
+    "name": "らいめいのこうげん 01",
     "element": "dark",
     "enemyLevel": 20,
     "enemyIds": [
@@ -1190,7 +1190,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 42,
-    "name": "雷鳴の高原 02",
+    "name": "らいめいのこうげん 02",
     "element": "fire",
     "enemyLevel": 21,
     "enemyIds": [
@@ -1219,7 +1219,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 43,
-    "name": "雷鳴の高原 03",
+    "name": "らいめいのこうげん 03",
     "element": "earth",
     "enemyLevel": 21,
     "enemyIds": [
@@ -1248,7 +1248,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 44,
-    "name": "雷鳴の高原 04",
+    "name": "らいめいのこうげん 04",
     "element": "ice",
     "enemyLevel": 22,
     "enemyIds": [
@@ -1277,7 +1277,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 45,
-    "name": "雷鳴の高原 05",
+    "name": "らいめいのこうげん 05",
     "element": "wind",
     "enemyLevel": 22,
     "enemyIds": [
@@ -1306,7 +1306,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 46,
-    "name": "雷鳴の高原 06",
+    "name": "らいめいのこうげん 06",
     "element": "dark",
     "enemyLevel": 23,
     "enemyIds": [
@@ -1335,7 +1335,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 47,
-    "name": "雷鳴の高原 07",
+    "name": "らいめいのこうげん 07",
     "element": "fire",
     "enemyLevel": 23,
     "enemyIds": [
@@ -1364,7 +1364,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 48,
-    "name": "雷鳴の高原 08",
+    "name": "らいめいのこうげん 08",
     "element": "light",
     "enemyLevel": 24,
     "enemyIds": [
@@ -1393,7 +1393,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 49,
-    "name": "雷鳴の高原 09",
+    "name": "らいめいのこうげん 09",
     "element": "ice",
     "enemyLevel": 24,
     "enemyIds": [
@@ -1422,7 +1422,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 50,
-    "name": "雷鳴の高原 10",
+    "name": "らいめいのこうげん 10",
     "element": "wind",
     "enemyLevel": 25,
     "enemyIds": [
@@ -1451,7 +1451,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 51,
-    "name": "白霜の峰 01",
+    "name": "はくそうのみね 01",
     "element": "dark",
     "enemyLevel": 25,
     "enemyIds": [
@@ -1480,7 +1480,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 52,
-    "name": "白霜の峰 02",
+    "name": "はくそうのみね 02",
     "element": "water",
     "enemyLevel": 26,
     "enemyIds": [
@@ -1509,7 +1509,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 53,
-    "name": "白霜の峰 03",
+    "name": "はくそうのみね 03",
     "element": "light",
     "enemyLevel": 26,
     "enemyIds": [
@@ -1538,7 +1538,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 54,
-    "name": "白霜の峰 04",
+    "name": "はくそうのみね 04",
     "element": "ice",
     "enemyLevel": 27,
     "enemyIds": [
@@ -1567,7 +1567,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 55,
-    "name": "白霜の峰 05",
+    "name": "はくそうのみね 05",
     "element": "wind",
     "enemyLevel": 27,
     "enemyIds": [
@@ -1596,7 +1596,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 56,
-    "name": "白霜の峰 06",
+    "name": "はくそうのみね 06",
     "element": "thunder",
     "enemyLevel": 28,
     "enemyIds": [
@@ -1625,7 +1625,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 57,
-    "name": "白霜の峰 07",
+    "name": "はくそうのみね 07",
     "element": "water",
     "enemyLevel": 28,
     "enemyIds": [
@@ -1654,7 +1654,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 58,
-    "name": "白霜の峰 08",
+    "name": "はくそうのみね 08",
     "element": "light",
     "enemyLevel": 29,
     "enemyIds": [
@@ -1683,7 +1683,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 59,
-    "name": "白霜の峰 09",
+    "name": "はくそうのみね 09",
     "element": "ice",
     "enemyLevel": 29,
     "enemyIds": [
@@ -1712,7 +1712,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 60,
-    "name": "白霜の峰 10",
+    "name": "はくそうのみね 10",
     "element": "earth",
     "enemyLevel": 30,
     "enemyIds": [
@@ -1741,7 +1741,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 61,
-    "name": "月影の森 01",
+    "name": "つきかげのもり 01",
     "element": "thunder",
     "enemyLevel": 30,
     "enemyIds": [
@@ -1770,7 +1770,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 62,
-    "name": "月影の森 02",
+    "name": "つきかげのもり 02",
     "element": "water",
     "enemyLevel": 31,
     "enemyIds": [
@@ -1799,7 +1799,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 63,
-    "name": "月影の森 03",
+    "name": "つきかげのもり 03",
     "element": "light",
     "enemyLevel": 31,
     "enemyIds": [
@@ -1828,7 +1828,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 64,
-    "name": "月影の森 04",
+    "name": "つきかげのもり 04",
     "element": "fire",
     "enemyLevel": 32,
     "enemyIds": [
@@ -1857,7 +1857,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 65,
-    "name": "月影の森 05",
+    "name": "つきかげのもり 05",
     "element": "earth",
     "enemyLevel": 32,
     "enemyIds": [
@@ -1886,7 +1886,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 66,
-    "name": "月影の森 06",
+    "name": "つきかげのもり 06",
     "element": "thunder",
     "enemyLevel": 33,
     "enemyIds": [
@@ -1915,7 +1915,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 67,
-    "name": "月影の森 07",
+    "name": "つきかげのもり 07",
     "element": "water",
     "enemyLevel": 33,
     "enemyIds": [
@@ -1944,7 +1944,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 68,
-    "name": "月影の森 08",
+    "name": "つきかげのもり 08",
     "element": "dark",
     "enemyLevel": 34,
     "enemyIds": [
@@ -1973,7 +1973,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 69,
-    "name": "月影の森 09",
+    "name": "つきかげのもり 09",
     "element": "fire",
     "enemyLevel": 34,
     "enemyIds": [
@@ -2002,7 +2002,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 70,
-    "name": "月影の森 10",
+    "name": "つきかげのもり 10",
     "element": "earth",
     "enemyLevel": 35,
     "enemyIds": [
@@ -2031,7 +2031,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 71,
-    "name": "光耀の聖域 01",
+    "name": "こうようのせいいき 01",
     "element": "thunder",
     "enemyLevel": 35,
     "enemyIds": [
@@ -2060,7 +2060,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 72,
-    "name": "光耀の聖域 02",
+    "name": "こうようのせいいき 02",
     "element": "wind",
     "enemyLevel": 36,
     "enemyIds": [
@@ -2089,7 +2089,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 73,
-    "name": "光耀の聖域 03",
+    "name": "こうようのせいいき 03",
     "element": "dark",
     "enemyLevel": 36,
     "enemyIds": [
@@ -2118,7 +2118,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 74,
-    "name": "光耀の聖域 04",
+    "name": "こうようのせいいき 04",
     "element": "fire",
     "enemyLevel": 37,
     "enemyIds": [
@@ -2147,7 +2147,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 75,
-    "name": "光耀の聖域 05",
+    "name": "こうようのせいいき 05",
     "element": "earth",
     "enemyLevel": 37,
     "enemyIds": [
@@ -2176,7 +2176,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 76,
-    "name": "光耀の聖域 06",
+    "name": "こうようのせいいき 06",
     "element": "ice",
     "enemyLevel": 38,
     "enemyIds": [
@@ -2205,7 +2205,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 77,
-    "name": "光耀の聖域 07",
+    "name": "こうようのせいいき 07",
     "element": "wind",
     "enemyLevel": 38,
     "enemyIds": [
@@ -2234,7 +2234,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 78,
-    "name": "光耀の聖域 08",
+    "name": "こうようのせいいき 08",
     "element": "dark",
     "enemyLevel": 39,
     "enemyIds": [
@@ -2263,7 +2263,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 79,
-    "name": "光耀の聖域 09",
+    "name": "こうようのせいいき 09",
     "element": "fire",
     "enemyLevel": 39,
     "enemyIds": [
@@ -2292,7 +2292,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 80,
-    "name": "光耀の聖域 10",
+    "name": "こうようのせいいき 10",
     "element": "light",
     "enemyLevel": 40,
     "enemyIds": [
@@ -2321,7 +2321,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 81,
-    "name": "古竜の遺跡 01",
+    "name": "こりゅうのいせき 01",
     "element": "ice",
     "enemyLevel": 40,
     "enemyIds": [
@@ -2350,7 +2350,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 82,
-    "name": "古竜の遺跡 02",
+    "name": "こりゅうのいせき 02",
     "element": "wind",
     "enemyLevel": 41,
     "enemyIds": [
@@ -2379,7 +2379,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 83,
-    "name": "古竜の遺跡 03",
+    "name": "こりゅうのいせき 03",
     "element": "dark",
     "enemyLevel": 41,
     "enemyIds": [
@@ -2408,7 +2408,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 84,
-    "name": "古竜の遺跡 04",
+    "name": "こりゅうのいせき 04",
     "element": "water",
     "enemyLevel": 42,
     "enemyIds": [
@@ -2437,7 +2437,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 85,
-    "name": "古竜の遺跡 05",
+    "name": "こりゅうのいせき 05",
     "element": "light",
     "enemyLevel": 42,
     "enemyIds": [
@@ -2466,7 +2466,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 86,
-    "name": "古竜の遺跡 06",
+    "name": "こりゅうのいせき 06",
     "element": "ice",
     "enemyLevel": 43,
     "enemyIds": [
@@ -2495,7 +2495,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 87,
-    "name": "古竜の遺跡 07",
+    "name": "こりゅうのいせき 07",
     "element": "wind",
     "enemyLevel": 43,
     "enemyIds": [
@@ -2524,7 +2524,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 88,
-    "name": "古竜の遺跡 08",
+    "name": "こりゅうのいせき 08",
     "element": "thunder",
     "enemyLevel": 44,
     "enemyIds": [
@@ -2553,7 +2553,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 89,
-    "name": "古竜の遺跡 09",
+    "name": "こりゅうのいせき 09",
     "element": "water",
     "enemyLevel": 44,
     "enemyIds": [
@@ -2582,7 +2582,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 90,
-    "name": "古竜の遺跡 10",
+    "name": "こりゅうのいせき 10",
     "element": "light",
     "enemyLevel": 45,
     "enemyIds": [
@@ -2611,7 +2611,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 91,
-    "name": "天空の終極 01",
+    "name": "てんくうのしゅうきょく 01",
     "element": "ice",
     "enemyLevel": 45,
     "enemyIds": [
@@ -2640,7 +2640,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 92,
-    "name": "天空の終極 02",
+    "name": "てんくうのしゅうきょく 02",
     "element": "earth",
     "enemyLevel": 46,
     "enemyIds": [
@@ -2669,7 +2669,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 93,
-    "name": "天空の終極 03",
+    "name": "てんくうのしゅうきょく 03",
     "element": "thunder",
     "enemyLevel": 46,
     "enemyIds": [
@@ -2698,7 +2698,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 94,
-    "name": "天空の終極 04",
+    "name": "てんくうのしゅうきょく 04",
     "element": "water",
     "enemyLevel": 47,
     "enemyIds": [
@@ -2727,7 +2727,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 95,
-    "name": "天空の終極 05",
+    "name": "てんくうのしゅうきょく 05",
     "element": "light",
     "enemyLevel": 47,
     "enemyIds": [
@@ -2756,7 +2756,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 96,
-    "name": "天空の終極 06",
+    "name": "てんくうのしゅうきょく 06",
     "element": "fire",
     "enemyLevel": 48,
     "enemyIds": [
@@ -2785,7 +2785,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 97,
-    "name": "天空の終極 07",
+    "name": "てんくうのしゅうきょく 07",
     "element": "earth",
     "enemyLevel": 48,
     "enemyIds": [
@@ -2814,7 +2814,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 98,
-    "name": "天空の終極 08",
+    "name": "てんくうのしゅうきょく 08",
     "element": "thunder",
     "enemyLevel": 49,
     "enemyIds": [
@@ -2843,7 +2843,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 99,
-    "name": "天空の終極 09",
+    "name": "てんくうのしゅうきょく 09",
     "element": "water",
     "enemyLevel": 49,
     "enemyIds": [
@@ -2872,7 +2872,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 100,
-    "name": "天空の終極 10",
+    "name": "てんくうのしゅうきょく 10",
     "element": "dark",
     "enemyLevel": 50,
     "enemyIds": [
