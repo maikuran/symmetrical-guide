@@ -1,63 +1,70 @@
 # Dragon Battle v1.0
 
-ブラウザで動くドラゴン育成・バトルゲームです。ゲーム名、バージョン、セーブ形式は `Dragon Battle v1.0` / `DBSAVE 1.0` のままです。
+ブラウザーで遊べる、ドラゴン育成・探索・ターン制バトルゲームです。ゲーム名、バージョン、セーブ形式は `Dragon Battle v1.0` / `DBSAVE 1.0` のままです。
 
 ## 起動方法
 
-- `index.html` をローカルサーバーで開きます。
-- `./serve.sh` または `node server.js 8000` を実行し、表示されたローカルURLへアクセスします。
-- セーブはブラウザの `localStorage` に自動保存されます。エクスポートした `.dbsave` ファイルから復元もできます。
+- `index.html` をローカルサーバー経由で開きます。
+- `./serve.sh` または `node server.js 8000` を実行し、表示されたローカルURLへアクセスしてください。
+- セーブデータはブラウザーの `localStorage` に自動保存されます。.dbsave ファイルとして書き出し、読み込むこともできます。
 
-## はじめに
+## 基本の遊び方
 
-1. 「ぼうけんをはじめる」でホームへ進みます。
-2. 「いくせい」→「レベルを上げる」でドラゴンを選び、食料を与えます。食料10こで50 EXPです。
-3. 食料が足りない場合は「しせつ」→「農場の収穫」を押します。
-4. ステージ1はLv.1のドラゴン1体の敵です。最初の2体で勝てるよう、敵のHP・攻撃力を抑えています。
-5. ドラゴンのシギルは「図鑑」→所持ドラゴン→「シギルそうび」から装着します。装着・取り外し・融合にはシギルトリンケットが必要です。
-6. スキル習得は「アカデミー」です。餌やりとスキル訓練は別の仕組みです。
+1. 「冒険を始める」を押して、浮遊島キャンプへ進みます。
+2. 「育成」でドラゴンに食料を与え、経験値を獲得します。
+3. 食料は農場で時間経過に応じて生産されます。生産済みの食料を収穫して使用してください。
+4. 「バトル」ではドラゴンを1～3体選び、野生のドラゴンやステージの敵と戦います。
+5. 「アカデミー」で属性スキルを研究し、レベル6の習得後はマスタリーを研究できます。
+6. 図鑑でドラゴンを選ぶと、シギルの装備・取り外しやステータス強化を行えます。
 
 ## 育成と施設
 
-- 餌やり: 食料を消費してドラゴンEXPを獲得。レベル上限は通常Lv.10。
-- 属性神殿: 属性ごとに購入し、その属性のドラゴン上限をLv.20へ解放。以後、Lv.30は同属性Lv.20を3体、Lv.40は同属性Lv.25を4体などの条件で段階解放。
-- アカデミー: 属性スキルLv.1～6を時間をかけて習得。Lv.6は12時間。Lv.6習得後、マスタリー研究に12時間。
-- 農場: 食料を収穫。ジェムツリーは3時間ごと、ジェム鉱山は8時間ごとにオフライン生産。
-- 繁殖: 親ドラゴン2体を選択。生息地の空き容量が必要。時間経過後に孵化。
+- 食料を消費してドラゴン経験値を獲得します。通常のレベル上限は10です。
+- 属性神殿を強化すると、該当属性のドラゴンのレベル上限が20、30、40、50へ段階的に上がります。
+- アカデミーでは属性スキルをレベル1～6まで研究できます。研究には実時間が必要です。
+- 農場は時間経過で食料を生産します。ジェムツリーとジェム鉱山も時間経過で資源を生産します。
+- 交配では親ドラゴンを2体選びます。生息地に空きがある場合、時間経過後に卵が孵化します。
 
 ## バトル
 
-- 1～3体のドラゴンを選んで戦闘できます。
-- ステージは100面。各面の敵編成・レベル・報酬を定義しています。
-- 味方は選んだ全員が1巡ずつ行動してから敵のターンになります。
-- 敵AIも習得スキル、シギル、状態効果を使用します。
-- アリーナはDragonbaseの参戦プロフィールを読み込んでAI対戦します。接続できない場合はローカルAIに切り替わります。
+- 味方は選択した全員が順番に行動した後、敵チームのターンになります。
+- 属性相性、スキル、マスタリー、シギル、状態効果が戦闘に影響します。
+- 冒険ステージは全100面です。敵編成、レベル、報酬はステージごとに設定されています。
+- アリーナではDragonbaseに登録されたチームを読み込み、AI対戦を行います。外部接続ができない場合、登録済みデータのキャッシュを利用します。
 
 ## シギル
 
-- 5タイプ: 王道、守護、生命、疾風、属性。
-- 5ランク: Common、Normal、Hyper、Super、Extreme。
-- 融合: Common×5→Normal、Normal×6→Hyper、Hyper×7→Super、Super×8→Extreme。
-- ドラゴンへの装着、取り外し、融合にシギルトリンケットを使用します。
-- 王道は最大HPに応じて追加ダメージを与えます。
+シギルは12種類あります。
 
-## Dragonbase
+- 王道：現在HPが最大HPに占める割合が高いほど、追加ダメージが増加します。
+- 守護：受けるダメージを軽減します。
+- 生命：最大HPを増加させます。
+- 疾風：攻撃力と急所率を強化します。
+- 属性：属性スキルの威力を強化します。
+- 猛攻：攻撃力を大きく強化します。
+- 幸運：急所率を強化します。
+- 再生：行動時にHPを回復します。
+- 貫通：敵の防御によるダメージ軽減を一部無視します。
+- 共鳴：属性スキルと耐久力を強化します。
+- 要塞：最大HPを増加させ、被ダメージを軽減します。
+- 吸命：与えたダメージの一部をHPとして吸収します。
 
-アリーナ画面からプレイヤー名、参戦ドラゴン1～3体、GitHubトークンを設定して登録します。トークンの保存を明示的に選んだ場合、localStorageとIndexedDBの両方へ端末内保存します。これは暗号化されない端末内保存です。共有端末では保存しないでください。
+シギルには5段階のランク（Common、Normal、Hyper、Super、Extreme）があります。融合には同ランクのシギルとシギルトリンケットが必要です。シギルの種類とランクは別々に所持数を管理します。
 
-12月31日のシーズン終了時、全員にウペリドラゴンを配布し、Dragonbase登録プロフィールのトロフィー最多プレイヤーにリースクドラゴンを配布します。順位の確定にはDragonbaseへの接続が必要です。
+## 2026年冬の限定イベント
 
-### Arena, trinkets, and local save destination
+- 2026年12月22日から12月25日まで開催します（日本時間）。
+- クリオノックス（dragon-61）は、期間中なら全プレイヤーが条件なしで受け取れます。毎日のランダムギフトとは別枠です。
+- 追加ギフトでは、dragon-62～dragon-70の9体から、1日1体をランダムで受け取れます。同じドラゴンは重複しません。
+- 期間中に受け取れる限定ドラゴンは、クリオノックスを含めて最大10体です。
 
-- In Arena, select 1–3 of your dragons, choose a player shown in the Dragonbase roster, then start the match. Registered opponent teams are controlled by AI. The last successfully loaded roster is cached locally for offline display.
-- Normal trinkets are battle drops. Five normal trinkets improve one chosen stat on a dragon: HP (+5%), attack (+4%), or defense (+4%). Sigil trinkets are a separate currency used only for sigil equipment, removal, and fusion.
-- Neutral base stats are HP 200 / attack 60 at level 1. Elements and combinations modify the base. Level-30 neutral reference HP is 63,894; the current dragon set ranges from 60,061 to 84,660 HP before other bonuses.
-- The save page remembers a relative save path. Choose a destination folder in a browser that supports the File System Access API to write the `.dbsave` file there. The browser does not permit arbitrary absolute path access.
+## 保存先とDragonbase
 
-## 2026 Winter update (v1.0)
-- Farm food is produced over real time: 6 food/hour at Farm Lv.1, with a 12-hour storage cap. Harvesting only collects produced food.
-- Each player-level increase grants one unowned single-element dragon.
-- The December 22–25, 2026 joke event “ぼっちなあなたにエンシェントプレゼント” grants one random, non-repeating limited dragon per day from a ten-dragon roster.
-- Cryonox (クリオノックス) is the blue cosmic crystal Ancient dragon in the event roster.
-- All 70 dragon portraits have individual SVG artwork; the original 60 and 10 limited additions are included.
-- Dragonbase file path and branch settings are remembered in localStorage and in the save settings.
+- ローカルセーブは `.dbsave` ファイルに書き出せます。ブラウザーが対応している場合、保存先フォルダーを指定できます。
+- GitHub連携にはDragonbaseリポジトリへのアクセス権を持つトークンが必要です。
+- 公開リポジトリへ個人情報や認証情報を保存しないでください。共有端末ではトークンを保存しないでください。
+
+## ドラゴン図鑑の文章と外見
+
+- 全70体の説明文と外見説明を個別に整えています。
+- dragon-62～dragon-70は、既存ドラゴンと同じ図鑑用の画角、線の太さ、顔の表現、陰影に合わせて描き直しています。属性ごとの翼、冠羽、尾、装飾はそれぞれ異なります。

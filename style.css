@@ -2,3 +2,18 @@
 .status-row{display:flex;justify-content:center;align-items:center;gap:4px;min-height:25px;margin-top:4px}.status-icon{width:22px;height:22px;object-fit:contain;vertical-align:middle}.team-fighter .sigil-badge{display:inline-flex;align-items:center;gap:3px;margin:3px}.team-fighter .sigil-badge img{width:23px;height:23px}.action-dragon img{width:42px;height:42px;object-fit:contain}
 .skill-display{display:flex;align-items:center;gap:10px}.skill-display img{width:48px;height:48px;object-fit:contain}.mastery-icon{width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:7px}
 .status-icon{width:22px;height:22px;object-fit:contain}
+/* Unified collectible-art presentation */
+.dragon-card img:not(.element-tag img){filter:drop-shadow(0 5px 5px #263e5b30);transition:transform .2s,filter .2s}
+.dragon-card:hover img:not(.element-tag img){transform:translateY(-3px) scale(1.035);filter:drop-shadow(0 8px 7px #263e5b38)}
+.detail-hero>img{filter:drop-shadow(0 9px 9px #263e5b35);background:radial-gradient(ellipse at 50% 58%,#fff 0%,#edf3f8 70%)}
+.sigil-type{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:122px;padding:14px;background:linear-gradient(145deg,#fff,#f1f5fa);border:1px solid #dce5ef;border-radius:15px;box-shadow:0 4px 14px #263e5b0d}
+.sigil-type img{width:48px;height:48px;object-fit:contain;filter:drop-shadow(0 3px 4px #263e5b30)}
+.sigil-badge{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#fff8e6,#e8f1ff);border:1px solid #d7e0eb;border-radius:12px;padding:5px 9px;margin:4px;box-shadow:0 2px 7px #1b35521a}
+.sigil-badge img{width:27px;height:27px;filter:drop-shadow(0 2px 2px #20334a33)}
+.skill-display img,.mastery-icon,.status-icon,.status-row img,.element-tag img{filter:drop-shadow(0 2px 3px #20334a30)}
+.skill-display{padding:10px 12px;background:linear-gradient(120deg,#f4f8fc,#eaf1f8);border:1px solid #dce6f0;border-radius:13px}
+.status-row img{width:24px;height:24px;padding:2px;border-radius:7px;background:#ffffffb8}
+.battle-actions button{display:inline-flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 3px 10px #29466b22}
+.christmas-card{margin-top:18px;border-color:#dce4f0;background:linear-gradient(145deg,#fff,#f3f7fc)}
+.christmas-dragon img{filter:drop-shadow(0 7px 8px #263e5b30)}
+@media(max-width:700px){.sigil-type{min-height:110px;padding:11px}.sigil-type img{width:42px;height:42px}}

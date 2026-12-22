@@ -1,7 +1,7 @@
 window.EXPEDITION_STAGES=[
   {
     "id": 1,
-    "name": "そらのたび 01",
+    "name": "空の旅 01",
     "element": "earth",
     "enemyLevel": 1,
     "enemyIds": [
@@ -20,7 +20,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 2,
-    "name": "そらのたび 02",
+    "name": "空の旅 02",
     "element": "thunder",
     "enemyLevel": 1,
     "enemyIds": [
@@ -39,7 +39,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 3,
-    "name": "そらのたび 03",
+    "name": "空の旅 03",
     "element": "water",
     "enemyLevel": 1,
     "enemyIds": [
@@ -58,7 +58,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 4,
-    "name": "そらのたび 04",
+    "name": "空の旅 04",
     "element": "dark",
     "enemyLevel": 2,
     "enemyIds": [
@@ -77,7 +77,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 5,
-    "name": "そらのたび 05",
+    "name": "空の旅 05",
     "element": "fire",
     "enemyLevel": 2,
     "enemyIds": [
@@ -96,7 +96,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 6,
-    "name": "そらのたび 06",
+    "name": "空の旅 06",
     "element": "earth",
     "enemyLevel": 3,
     "enemyIds": [
@@ -115,7 +115,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 7,
-    "name": "そらのたび 07",
+    "name": "空の旅 07",
     "element": "thunder",
     "enemyLevel": 3,
     "enemyIds": [
@@ -134,7 +134,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 8,
-    "name": "そらのたび 08",
+    "name": "空の旅 08",
     "element": "wind",
     "enemyLevel": 4,
     "enemyIds": [
@@ -153,7 +153,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 9,
-    "name": "そらのたび 09",
+    "name": "空の旅 09",
     "element": "dark",
     "enemyLevel": 4,
     "enemyIds": [
@@ -172,7 +172,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 10,
-    "name": "ぞくせいのしゅごしゃ 10",
+    "name": "属性の守護者 10",
     "element": "fire",
     "enemyLevel": 5,
     "enemyIds": [
@@ -191,7 +191,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 11,
-    "name": "そらのたび 11",
+    "name": "空の旅 11",
     "element": "earth",
     "enemyLevel": 5,
     "enemyIds": [
@@ -210,7 +210,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 12,
-    "name": "そらのたび 12",
+    "name": "空の旅 12",
     "element": "ice",
     "enemyLevel": 6,
     "enemyIds": [
@@ -229,7 +229,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 13,
-    "name": "そらのたび 13",
+    "name": "空の旅 13",
     "element": "wind",
     "enemyLevel": 6,
     "enemyIds": [
@@ -248,7 +248,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 14,
-    "name": "そらのたび 14",
+    "name": "空の旅 14",
     "element": "dark",
     "enemyLevel": 7,
     "enemyIds": [
@@ -267,7 +267,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 15,
-    "name": "そらのたび 15",
+    "name": "空の旅 15",
     "element": "fire",
     "enemyLevel": 7,
     "enemyIds": [
@@ -286,7 +286,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 16,
-    "name": "そらのたび 16",
+    "name": "空の旅 16",
     "element": "light",
     "enemyLevel": 8,
     "enemyIds": [
@@ -305,7 +305,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 17,
-    "name": "そらのたび 17",
+    "name": "空の旅 17",
     "element": "ice",
     "enemyLevel": 8,
     "enemyIds": [
@@ -324,7 +324,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 18,
-    "name": "そらのたび 18",
+    "name": "空の旅 18",
     "element": "wind",
     "enemyLevel": 9,
     "enemyIds": [
@@ -343,7 +343,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 19,
-    "name": "そらのたび 19",
+    "name": "空の旅 19",
     "element": "dark",
     "enemyLevel": 9,
     "enemyIds": [
@@ -362,7 +362,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 20,
-    "name": "ぞくせいのしゅごしゃ 20",
+    "name": "属性の守護者 20",
     "element": "water",
     "enemyLevel": 10,
     "enemyIds": [
@@ -381,7 +381,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 21,
-    "name": "そらのたび 21",
+    "name": "空の旅 21",
     "element": "light",
     "enemyLevel": 10,
     "enemyIds": [
@@ -400,7 +400,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 22,
-    "name": "そらのたび 22",
+    "name": "空の旅 22",
     "element": "ice",
     "enemyLevel": 11,
     "enemyIds": [
@@ -419,7 +419,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 23,
-    "name": "そらのたび 23",
+    "name": "空の旅 23",
     "element": "wind",
     "enemyLevel": 11,
     "enemyIds": [
@@ -438,7 +438,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 24,
-    "name": "そらのたび 24",
+    "name": "空の旅 24",
     "element": "thunder",
     "enemyLevel": 12,
     "enemyIds": [
@@ -457,7 +457,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 25,
-    "name": "そらのたび 25",
+    "name": "空の旅 25",
     "element": "water",
     "enemyLevel": 12,
     "enemyIds": [
@@ -476,7 +476,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 26,
-    "name": "そらのたび 26",
+    "name": "空の旅 26",
     "element": "light",
     "enemyLevel": 13,
     "enemyIds": [
@@ -495,7 +495,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 27,
-    "name": "そらのたび 27",
+    "name": "空の旅 27",
     "element": "ice",
     "enemyLevel": 13,
     "enemyIds": [
@@ -514,7 +514,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 28,
-    "name": "そらのたび 28",
+    "name": "空の旅 28",
     "element": "earth",
     "enemyLevel": 13,
     "enemyIds": [
@@ -533,7 +533,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 29,
-    "name": "そらのたび 29",
+    "name": "空の旅 29",
     "element": "thunder",
     "enemyLevel": 14,
     "enemyIds": [
@@ -552,7 +552,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 30,
-    "name": "ぞくせいのしゅごしゃ 30",
+    "name": "属性の守護者 30",
     "element": "water",
     "enemyLevel": 14,
     "enemyIds": [
@@ -571,7 +571,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 31,
-    "name": "そらのたび 31",
+    "name": "空の旅 31",
     "element": "light",
     "enemyLevel": 15,
     "enemyIds": [
@@ -590,7 +590,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 32,
-    "name": "そらのたび 32",
+    "name": "空の旅 32",
     "element": "fire",
     "enemyLevel": 15,
     "enemyIds": [
@@ -609,7 +609,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 33,
-    "name": "そらのたび 33",
+    "name": "空の旅 33",
     "element": "earth",
     "enemyLevel": 16,
     "enemyIds": [
@@ -628,7 +628,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 34,
-    "name": "そらのたび 34",
+    "name": "空の旅 34",
     "element": "thunder",
     "enemyLevel": 16,
     "enemyIds": [
@@ -647,7 +647,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 35,
-    "name": "そらのたび 35",
+    "name": "空の旅 35",
     "element": "water",
     "enemyLevel": 17,
     "enemyIds": [
@@ -666,7 +666,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 36,
-    "name": "そらのたび 36",
+    "name": "空の旅 36",
     "element": "dark",
     "enemyLevel": 17,
     "enemyIds": [
@@ -685,7 +685,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 37,
-    "name": "そらのたび 37",
+    "name": "空の旅 37",
     "element": "fire",
     "enemyLevel": 18,
     "enemyIds": [
@@ -704,7 +704,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 38,
-    "name": "そらのたび 38",
+    "name": "空の旅 38",
     "element": "earth",
     "enemyLevel": 18,
     "enemyIds": [
@@ -723,7 +723,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 39,
-    "name": "そらのたび 39",
+    "name": "空の旅 39",
     "element": "thunder",
     "enemyLevel": 19,
     "enemyIds": [
@@ -742,7 +742,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 40,
-    "name": "ぞくせいのしゅごしゃ 40",
+    "name": "属性の守護者 40",
     "element": "wind",
     "enemyLevel": 19,
     "enemyIds": [
@@ -761,7 +761,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 41,
-    "name": "そらのたび 41",
+    "name": "空の旅 41",
     "element": "dark",
     "enemyLevel": 20,
     "enemyIds": [
@@ -780,7 +780,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 42,
-    "name": "そらのたび 42",
+    "name": "空の旅 42",
     "element": "fire",
     "enemyLevel": 20,
     "enemyIds": [
@@ -799,7 +799,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 43,
-    "name": "そらのたび 43",
+    "name": "空の旅 43",
     "element": "earth",
     "enemyLevel": 21,
     "enemyIds": [
@@ -818,7 +818,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 44,
-    "name": "そらのたび 44",
+    "name": "空の旅 44",
     "element": "ice",
     "enemyLevel": 21,
     "enemyIds": [
@@ -837,7 +837,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 45,
-    "name": "そらのたび 45",
+    "name": "空の旅 45",
     "element": "wind",
     "enemyLevel": 22,
     "enemyIds": [
@@ -856,7 +856,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 46,
-    "name": "そらのたび 46",
+    "name": "空の旅 46",
     "element": "dark",
     "enemyLevel": 22,
     "enemyIds": [
@@ -875,7 +875,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 47,
-    "name": "そらのたび 47",
+    "name": "空の旅 47",
     "element": "fire",
     "enemyLevel": 23,
     "enemyIds": [
@@ -894,7 +894,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 48,
-    "name": "そらのたび 48",
+    "name": "空の旅 48",
     "element": "light",
     "enemyLevel": 23,
     "enemyIds": [
@@ -913,7 +913,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 49,
-    "name": "そらのたび 49",
+    "name": "空の旅 49",
     "element": "ice",
     "enemyLevel": 24,
     "enemyIds": [
@@ -932,7 +932,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 50,
-    "name": "ぞくせいのしゅごしゃ 50",
+    "name": "属性の守護者 50",
     "element": "wind",
     "enemyLevel": 24,
     "enemyIds": [
@@ -951,7 +951,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 51,
-    "name": "そらのたび 51",
+    "name": "空の旅 51",
     "element": "dark",
     "enemyLevel": 25,
     "enemyIds": [
@@ -970,7 +970,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 52,
-    "name": "そらのたび 52",
+    "name": "空の旅 52",
     "element": "water",
     "enemyLevel": 25,
     "enemyIds": [
@@ -989,7 +989,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 53,
-    "name": "そらのたび 53",
+    "name": "空の旅 53",
     "element": "light",
     "enemyLevel": 25,
     "enemyIds": [
@@ -1008,7 +1008,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 54,
-    "name": "そらのたび 54",
+    "name": "空の旅 54",
     "element": "ice",
     "enemyLevel": 26,
     "enemyIds": [
@@ -1027,7 +1027,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 55,
-    "name": "そらのたび 55",
+    "name": "空の旅 55",
     "element": "wind",
     "enemyLevel": 26,
     "enemyIds": [
@@ -1046,7 +1046,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 56,
-    "name": "そらのたび 56",
+    "name": "空の旅 56",
     "element": "thunder",
     "enemyLevel": 27,
     "enemyIds": [
@@ -1065,7 +1065,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 57,
-    "name": "そらのたび 57",
+    "name": "空の旅 57",
     "element": "water",
     "enemyLevel": 27,
     "enemyIds": [
@@ -1084,7 +1084,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 58,
-    "name": "そらのたび 58",
+    "name": "空の旅 58",
     "element": "light",
     "enemyLevel": 28,
     "enemyIds": [
@@ -1103,7 +1103,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 59,
-    "name": "そらのたび 59",
+    "name": "空の旅 59",
     "element": "ice",
     "enemyLevel": 28,
     "enemyIds": [
@@ -1122,7 +1122,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 60,
-    "name": "ぞくせいのしゅごしゃ 60",
+    "name": "属性の守護者 60",
     "element": "earth",
     "enemyLevel": 29,
     "enemyIds": [
@@ -1141,7 +1141,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 61,
-    "name": "そらのたび 61",
+    "name": "空の旅 61",
     "element": "thunder",
     "enemyLevel": 29,
     "enemyIds": [
@@ -1160,7 +1160,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 62,
-    "name": "そらのたび 62",
+    "name": "空の旅 62",
     "element": "water",
     "enemyLevel": 30,
     "enemyIds": [
@@ -1179,7 +1179,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 63,
-    "name": "そらのたび 63",
+    "name": "空の旅 63",
     "element": "light",
     "enemyLevel": 30,
     "enemyIds": [
@@ -1198,7 +1198,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 64,
-    "name": "そらのたび 64",
+    "name": "空の旅 64",
     "element": "fire",
     "enemyLevel": 31,
     "enemyIds": [
@@ -1217,7 +1217,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 65,
-    "name": "そらのたび 65",
+    "name": "空の旅 65",
     "element": "earth",
     "enemyLevel": 31,
     "enemyIds": [
@@ -1236,7 +1236,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 66,
-    "name": "そらのたび 66",
+    "name": "空の旅 66",
     "element": "thunder",
     "enemyLevel": 32,
     "enemyIds": [
@@ -1255,7 +1255,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 67,
-    "name": "そらのたび 67",
+    "name": "空の旅 67",
     "element": "water",
     "enemyLevel": 32,
     "enemyIds": [
@@ -1274,7 +1274,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 68,
-    "name": "そらのたび 68",
+    "name": "空の旅 68",
     "element": "dark",
     "enemyLevel": 33,
     "enemyIds": [
@@ -1293,7 +1293,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 69,
-    "name": "そらのたび 69",
+    "name": "空の旅 69",
     "element": "fire",
     "enemyLevel": 33,
     "enemyIds": [
@@ -1312,7 +1312,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 70,
-    "name": "ぞくせいのしゅごしゃ 70",
+    "name": "属性の守護者 70",
     "element": "earth",
     "enemyLevel": 34,
     "enemyIds": [
@@ -1331,7 +1331,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 71,
-    "name": "そらのたび 71",
+    "name": "空の旅 71",
     "element": "thunder",
     "enemyLevel": 34,
     "enemyIds": [
@@ -1350,7 +1350,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 72,
-    "name": "そらのたび 72",
+    "name": "空の旅 72",
     "element": "wind",
     "enemyLevel": 35,
     "enemyIds": [
@@ -1369,7 +1369,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 73,
-    "name": "そらのたび 73",
+    "name": "空の旅 73",
     "element": "dark",
     "enemyLevel": 35,
     "enemyIds": [
@@ -1388,7 +1388,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 74,
-    "name": "そらのたび 74",
+    "name": "空の旅 74",
     "element": "fire",
     "enemyLevel": 36,
     "enemyIds": [
@@ -1407,7 +1407,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 75,
-    "name": "そらのたび 75",
+    "name": "空の旅 75",
     "element": "earth",
     "enemyLevel": 36,
     "enemyIds": [
@@ -1426,7 +1426,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 76,
-    "name": "そらのたび 76",
+    "name": "空の旅 76",
     "element": "ice",
     "enemyLevel": 37,
     "enemyIds": [
@@ -1445,7 +1445,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 77,
-    "name": "そらのたび 77",
+    "name": "空の旅 77",
     "element": "wind",
     "enemyLevel": 37,
     "enemyIds": [
@@ -1464,7 +1464,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 78,
-    "name": "そらのたび 78",
+    "name": "空の旅 78",
     "element": "dark",
     "enemyLevel": 37,
     "enemyIds": [
@@ -1483,7 +1483,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 79,
-    "name": "そらのたび 79",
+    "name": "空の旅 79",
     "element": "fire",
     "enemyLevel": 38,
     "enemyIds": [
@@ -1502,7 +1502,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 80,
-    "name": "ぞくせいのしゅごしゃ 80",
+    "name": "属性の守護者 80",
     "element": "light",
     "enemyLevel": 38,
     "enemyIds": [
@@ -1521,7 +1521,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 81,
-    "name": "そらのたび 81",
+    "name": "空の旅 81",
     "element": "ice",
     "enemyLevel": 39,
     "enemyIds": [
@@ -1540,7 +1540,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 82,
-    "name": "そらのたび 82",
+    "name": "空の旅 82",
     "element": "wind",
     "enemyLevel": 39,
     "enemyIds": [
@@ -1559,7 +1559,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 83,
-    "name": "そらのたび 83",
+    "name": "空の旅 83",
     "element": "dark",
     "enemyLevel": 40,
     "enemyIds": [
@@ -1578,7 +1578,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 84,
-    "name": "そらのたび 84",
+    "name": "空の旅 84",
     "element": "water",
     "enemyLevel": 40,
     "enemyIds": [
@@ -1597,7 +1597,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 85,
-    "name": "そらのたび 85",
+    "name": "空の旅 85",
     "element": "light",
     "enemyLevel": 41,
     "enemyIds": [
@@ -1616,7 +1616,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 86,
-    "name": "そらのたび 86",
+    "name": "空の旅 86",
     "element": "ice",
     "enemyLevel": 41,
     "enemyIds": [
@@ -1635,7 +1635,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 87,
-    "name": "そらのたび 87",
+    "name": "空の旅 87",
     "element": "wind",
     "enemyLevel": 42,
     "enemyIds": [
@@ -1654,7 +1654,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 88,
-    "name": "そらのたび 88",
+    "name": "空の旅 88",
     "element": "thunder",
     "enemyLevel": 42,
     "enemyIds": [
@@ -1673,7 +1673,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 89,
-    "name": "そらのたび 89",
+    "name": "空の旅 89",
     "element": "water",
     "enemyLevel": 43,
     "enemyIds": [
@@ -1692,7 +1692,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 90,
-    "name": "ぞくせいのしゅごしゃ 90",
+    "name": "属性の守護者 90",
     "element": "light",
     "enemyLevel": 43,
     "enemyIds": [
@@ -1711,7 +1711,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 91,
-    "name": "そらのたび 91",
+    "name": "空の旅 91",
     "element": "ice",
     "enemyLevel": 44,
     "enemyIds": [
@@ -1730,7 +1730,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 92,
-    "name": "そらのたび 92",
+    "name": "空の旅 92",
     "element": "earth",
     "enemyLevel": 44,
     "enemyIds": [
@@ -1749,7 +1749,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 93,
-    "name": "そらのたび 93",
+    "name": "空の旅 93",
     "element": "thunder",
     "enemyLevel": 45,
     "enemyIds": [
@@ -1768,7 +1768,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 94,
-    "name": "そらのたび 94",
+    "name": "空の旅 94",
     "element": "water",
     "enemyLevel": 45,
     "enemyIds": [
@@ -1787,7 +1787,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 95,
-    "name": "そらのたび 95",
+    "name": "空の旅 95",
     "element": "light",
     "enemyLevel": 46,
     "enemyIds": [
@@ -1806,7 +1806,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 96,
-    "name": "そらのたび 96",
+    "name": "空の旅 96",
     "element": "fire",
     "enemyLevel": 46,
     "enemyIds": [
@@ -1825,7 +1825,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 97,
-    "name": "そらのたび 97",
+    "name": "空の旅 97",
     "element": "earth",
     "enemyLevel": 47,
     "enemyIds": [
@@ -1844,7 +1844,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 98,
-    "name": "そらのたび 98",
+    "name": "空の旅 98",
     "element": "thunder",
     "enemyLevel": 47,
     "enemyIds": [
@@ -1863,7 +1863,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 99,
-    "name": "そらのたび 99",
+    "name": "空の旅 99",
     "element": "water",
     "enemyLevel": 48,
     "enemyIds": [
@@ -1882,7 +1882,7 @@ window.EXPEDITION_STAGES=[
   },
   {
     "id": 100,
-    "name": "さいしゅうしれん",
+    "name": "最終試練",
     "element": "dark",
     "enemyLevel": 48,
     "enemyIds": [

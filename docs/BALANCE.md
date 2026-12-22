@@ -34,7 +34,7 @@
 ## 2026-12-22 dragon stat and trinket pass
 
 - Neutral base before element modifiers: HP 200, attack 60, defense 40 at level 1. Each element and element combination modifies these base values.
-- Per-level growth: HP ×1.22, attack ×1.18, defense ×1.16. At level 30, the neutral reference reaches HP 63,894 and attack 7,290 before element, temple, sigil, or normal-trinket modifiers. Across the current 60 dragon definitions, level-30 HP ranges from 60,061 to 84,660 before other bonuses.
+- Per-level growth: HP ×1.22, attack ×1.18, defense ×1.16. At level 30, the neutral reference reaches HP 63,894 and attack 7,290 before element, temple, sigil, or normal-trinket modifiers. Across the current 70 dragon definitions, level-30 HP ranges from 60,061 to 84,660 before other bonuses.
 - Dual-element multiplier: ×1.12; triple-element multiplier: ×1.25. Each element also contributes a stat modifier, so different combinations have different results.
 - Normal battle trinkets are distinct from sigil trinkets. Five normal trinkets increase one selected stat: HP +5%, attack +4%, or defense +4%. Normal trinkets drop during battles; sigil trinkets remain dedicated to sigil equipment, removal, and fusion.
 
@@ -50,3 +50,11 @@
 - Harvesting only transfers already-produced food to the player; it never creates an instant fixed reward.
 - Each player-level increase grants one previously unowned dragon with exactly one element. The grant history is stored in `player.giftedLevels`.
 - The winter joke event has 10 limited dragons. One random, non-repeating dragon can be claimed each day from Dec 22 through Dec 25, 2026 (Japan time).
+
+## 2026-12-22 sigil and winter roster revision
+
+- Sigil catalogue expanded to 12 types: Royal, Guardian, Vitality, Swift, Elemental, Berserk, Fortune, Recovery, Piercing, Resonance, Fortress, and Vampire.
+- Royal bonus damage is proportional to current HP divided by maximum HP. At full HP it receives the full sigil bonus; the bonus decreases linearly as current HP falls.
+- Recovery restores 2.5% of maximum HP at the start of each action. Piercing ignores 22% of the target's defense contribution. Elemental and Resonance increase skill damage. Vampire restores 8% of damage dealt.
+- The Crionox gift is separate from the daily draw: every player can claim dragon-61 once from Dec 22 through Dec 25, 2026 (Japan time). The daily draw selects one non-repeating dragon from dragon-62 through dragon-70.
+- Dragon-62 through dragon-70 were redrawn using the same 250×250 portrait framing, line weight, body proportions, face treatment, and shading conventions as the original roster, with individual wing, crest, tail, and ornament silhouettes.

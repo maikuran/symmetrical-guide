@@ -1,19 +1,24 @@
-# Test Results — Dragon Battle v1.0
+# テスト結果 — Dragon Battle v1.0
 
-## Passed
-- `node --check js/game.js`
-- `node --check js/data.js`
-- `node --check server.js`
-- All 70 dragon IDs are unique and have matching SVG assets.
-- All 70 dragon SVG files pass XML validation (`xmlstarlet val -e`).
-- All 70 dragon SVG files have distinct SHA-256 hashes.
-- Event roster contains 10 unique limited dragons, including Cryonox (`dragon-61`).
-- Cryonox has Ancient, Ice, and Light attributes.
-- Node logic harness: farm produces 6 food per hour at Farm Lv.1, harvesting collects only accumulated production, player level-up grants an unowned single-element dragon, and the daily event claim grants one limited dragon.
-- Legacy-save migration harness: event state, farm timer, player gift history, and Dragonbase branch defaults are added safely.
-- Local HTTP checks: index, game script, data script, and event dragon SVG respond successfully.
-- ZIP integrity check (`unzip -t`).
+## 実施済み
 
-## Not verified
-- Chromium headless launch timed out in this environment; complete real-browser UI interaction and visual behavior are not claimed as verified.
-- Live GitHub/Dragonbase requests were not performed; they require the user's network access and GitHub token.
+- `node --check js/game.js`、`js/data.js`、`js/stages.js`、`server.js`：成功。
+- ドラゴン70体のIDがすべて一意で、各IDに対応するSVGが存在することを確認。
+- 属性9種類のIDが一意で、重複していたエンシェント項目を解消。
+- ドラゴン01～70の説明文を改稿。01～60に繰り返し使われていた定型文を解消し、外見説明も自然な日本語に修正。
+- 100ステージの名称を自然な日本語に修正。
+- dragon-62～dragon-70を既存dragon-01～dragon-60と同じ250×250の図鑑用画角、輪郭線、陰影、顔の描画規則に統一。9体それぞれの翼・冠羽・尾・装飾は個別に変更。
+- dragon-62～dragon-70のSVGをすべて描画し、表示崩れがないことを画像で確認。
+- シギル12種類のSVGを描画確認。定義名とアイコンファイルの対応も確認。
+- 古いセーブデータでも新シギルの所持数が0で補完される構造を確認。
+- 王道の追加ダメージが現在HP／最大HPの比率に比例する計算式になっていることを確認。
+- 再生、貫通、属性強化、吸命の戦闘処理を追加。
+- ひらがな自動変換処理を削除し、属性名、レアリティ、シギルランク、スキル名、マスタリー名、画面内の文章を日本語へ修正。
+- クリオノックスの独立した無料受け取りと、dragon-62～dragon-70の日替わりギフト処理を確認。
+- ローカルHTTP確認：トップページ、ゲームスクリプト、ドラゴンデータ、ステージデータ、dragon-62/70、シギルSVGがすべてHTTP 200。
+- `unzip -t`：最終ZIPで成功。
+
+## 未確認
+
+- Chromiumのヘッドレス起動が実行環境でタイムアウトしたため、実ブラウザー上での全画面操作、セーブ復元、戦闘の実操作までは確認できていません。
+- Dragonbaseへの接続はユーザー側のネットワークとGitHubトークンが必要です。
